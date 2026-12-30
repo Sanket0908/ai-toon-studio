@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26-12-chotu-birthday-cake-disaster",
+  "title": "The Kitten’s Birthday Cake Disaster 🎂🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 18,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "Close-up of a squashed little cake in an open bakery box; Chotu looks shocked. Soft kitchen window light.",
+    "thumbnail_direction": "Squashed cake in the box with Chotu’s shocked face."
+  },
+  "cast": "Chotu, a small golden puppy wearing a simple birthday hat.",
+  "prop_continuity": "One pastel pink cake, cardboard cake box, clean plates, berries, table.",
+  "hook_text": "Oh no… the birthday cake!",
+  "optional_caption": {
+    "text": "Oh no… the birthday cake!",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "Cake disaster: Open on Chotu lifting a cake box lid: the little cake inside is visibly squashed on one side. His eyes widen. Tight low-angle framing.",
+    "Time running out: The puppy waits at a decorated table with an empty plate. Chotu glances from puppy to cake and takes a breath.",
+    "New idea: Chotu uses a spoon to divide the already damaged cake into three small portions on clean plates. Match-cut to neat portions with berry smile faces.",
+    "Birthday reveal: Chotu slides the three little cakes to the puppy. Puppy’s eyebrows rise, then it beams at the matching smile faces.",
+    "Sweet punchline: They each take a tiny bite; Chotu has a small icing spot on his nose and puppy giggles. Tight symmetrical close-up."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "beat": "Cake disaster",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Shot action: Open on Chotu lifting a cake box lid: the little cake inside is visibly squashed on one side. His eyes widen. Tight low-angle framing.",
+      "foley": "Box creak, little gasp."
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "beat": "Time running out",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Shot action: The puppy waits at a decorated table with an empty plate. Chotu glances from puppy to cake and takes a breath.",
+      "foley": "Paper decoration flutter."
+    },
+    {
+      "start_seconds": 6,
+      "end_seconds": 10,
+      "beat": "New idea",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Shot action: Chotu uses a spoon to divide the already damaged cake into three small portions on clean plates. Match-cut to neat portions with berry smile faces.",
+      "foley": "Spoon tap, plate slide."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "beat": "Birthday reveal",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Shot action: Chotu slides the three little cakes to the puppy. Puppy’s eyebrows rise, then it beams at the matching smile faces.",
+      "foley": "Plate slide, happy bark."
+    },
+    {
+      "start_seconds": 15,
+      "end_seconds": 18,
+      "beat": "Sweet punchline",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Shot action: They each take a tiny bite; Chotu has a small icing spot on his nose and puppy giggles. Tight symmetrical close-up.",
+      "foley": "Tiny munch, cheerful giggle."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu, a small golden puppy wearing a simple birthday hat. One pastel pink cake, cardboard cake box, clean plates, berries, table. Sequence: 0–3s: Open on Chotu lifting a cake box lid: the little cake inside is visibly squashed on one side. His eyes widen. Tight low-angle framing. 3–6s: The puppy waits at a decorated table with an empty plate. Chotu glances from puppy to cake and takes a breath. 6–10s: Chotu uses a spoon to divide the already damaged cake into three small portions on clean plates. Match-cut to neat portions with berry smile faces. 10–15s: Chotu slides the three little cakes to the puppy. Puppy’s eyebrows rise, then it beams at the matching smile faces. 15–18s: They each take a tiny bite; Chotu has a small icing spot on his nose and puppy giggles. Tight symmetrical close-up.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed."
+  ],
+  "description": "The cake did not go to plan, but Chotu found a way to make the birthday special.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 2,
+    "reason": "Strong visual mishap in the opening and a clever, happy solution; readable with sound off. Cake and icing continuity need careful staging.",
+    "validation": "Creative judgment only; not a prediction of views."
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "window": "month",
+  "per_query": 40,
+  "niches": {
+    "hindi_ai_story": ["ai animated story hindi", "hindi cartoon kahani ai", "ai moral story hindi"],
+    "hindi_comedy_cartoon": ["hindi cartoon comedy shorts", "desi family cartoon funny", "funny hindi animation"],
+    "pixar_style_ai": ["pixar style ai animation", "ai 3d animation short film", "ai cartoon short film"],
+    "english_ai_story": ["ai animated story english", "ai animation funny shorts", "ai generated cartoon story"],
+    "ai_animals": ["ai funny animals video", "ai cat story", "ai animal cartoon shorts"],
+    "regional": ["kannada cartoon comedy", "tamil cartoon comedy ai", "telugu ai animation story"],
+    "ai_trend_formats": ["ai fruit love story", "ai baby podcast", "ai cooking animation", "ai history pov"]
+  }
+}

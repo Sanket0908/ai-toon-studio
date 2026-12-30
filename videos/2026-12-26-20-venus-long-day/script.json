@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-26-20-venus-long-day",
+  "status": "rendered",
+  "title": "On Venus, One Spin Lasts Longer Than a Year!",
+  "format": "canvas_cartoon",
+  "film": "venus",
+  "aspect": "9:16",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "style": "Original colorful 2D cartoon rendered locally",
+  "shots": [
+    {
+      "n": 1,
+      "visual": "Kabir holds a birthday cake beside a slowly turning Venus.",
+      "narration": {
+        "en": "On Venus, one full spin takes longer than an entire year!",
+        "hi": "शुक्र ग्रह पर एक बार घूमने में एक पूरे साल से भी ज़्यादा समय लगता है!"
+      },
+      "mood": "happy",
+      "effect": "pop",
+      "time": "0:00–0:04"
+    },
+    {
+      "n": 2,
+      "visual": "Kabir's spaceship approaches Venus with a birthday cake inside.",
+      "narration": {
+        "en": "Kabir flew there to celebrate his birthday. He planned to wait for just one rotation.",
+        "hi": "कबीर अपना जन्मदिन मनाने वहाँ गया। उसने सोचा, बस एक चक्कर का इंतज़ार करूँगा।"
+      },
+      "mood": "wonder",
+      "effect": "launch",
+      "time": "0:04–0:10"
+    },
+    {
+      "n": 3,
+      "visual": "Animated diagram shows Venus orbiting the Sun in 225 Earth days.",
+      "narration": {
+        "en": "Venus travels around the Sun in about two hundred and twenty-five Earth days.",
+        "hi": "शुक्र को सूरज का चक्कर लगाने में धरती के लगभग दो सौ पच्चीस दिन लगते हैं।"
+      },
+      "mood": "wonder",
+      "effect": "",
+      "time": "0:10–0:15"
+    },
+    {
+      "n": 4,
+      "visual": "Venus rotates slowly while calendar pages fly past and Kabir waits.",
+      "narration": {
+        "en": "But Venus spins so slowly that one full rotation takes about two hundred and forty-three Earth days.",
+        "hi": "लेकिन शुक्र अपनी धुरी पर इतनी धीरे घूमता है कि एक पूरा चक्कर लगाने में लगभग दो सौ तैंतालीस दिन लग जाते हैं।"
+      },
+      "mood": "wonder",
+      "effect": "",
+      "time": "0:15–0:21"
+    },
+    {
+      "n": 5,
+      "visual": "Comparison of Earth and Venus rotating in opposite directions.",
+      "narration": {
+        "en": "And it spins backwards! On Venus, the Sun would rise in the west.",
+        "hi": "और ये उल्टी दिशा में घूमता है! शुक्र पर सूरज पश्चिम से निकलेगा।"
+      },
+      "mood": "wonder",
+      "effect": "pop",
+      "time": "0:21–0:26"
+    },
+    {
+      "n": 6,
+      "visual": "A thermometer shoots up as Kabir sweats and his cake melts.",
+      "narration": {
+        "en": "Then Kabir checked the temperature. Four hundred and sixty-five degrees Celsius! That's hot enough to melt lead.",
+        "hi": "तभी कबीर ने तापमान देखा। चार सौ पैंसठ डिग्री सेल्सियस! इतनी गर्मी में सीसा भी पिघल जाता है।"
+      },
+      "mood": "tense",
+      "effect": "heat",
+      "time": "0:26–0:33"
+    },
+    {
+      "n": 7,
+      "visual": "The spaceship races away from Venus toward Earth.",
+      "narration": {
+        "en": "He grabbed his cake and raced straight back to Earth.",
+        "hi": "उसने केक उठाया और सीधे धरती की तरफ़ भाग निकला।"
+      },
+      "mood": "tense",
+      "effect": "launch",
+      "time": "0:33–0:36"
+    },
+    {
+      "n": 8,
+      "visual": "Kabir and Meera celebrate with a fresh cake on a cozy couch.",
+      "narration": {
+        "en": "Meera lit a fresh cake. Kabir smiled and said, \"Next year, we're staying on the couch.\"",
+        "hi": "मीरा ने नया केक जलाया। कबीर मुस्कुराकर बोला, \"अगले साल, हम सोफ़े पर ही जन्मदिन मनाएँगे।\""
+      },
+      "mood": "happy",
+      "effect": "happy",
+      "time": "0:36–0:43"
+    }
+  ],
+  "notes": "The 243-day figure is Venus's sidereal rotation period. Its solar day, from noon to noon, is about 117 Earth days. The birthday visit is fictional.",
+  "sources": [
+    "https://science.nasa.gov/venus/venus-facts/"
+  ],
+  "runtime_seconds": 42.5333
+}

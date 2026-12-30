@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26-15-chotu-snowman-scarf",
+  "title": "The Missing Red Scarf 🧣🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 18,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "Red scarf caught in a gust, filling the frame while Chotu reaches surprised from a snowy path.",
+    "thumbnail_direction": "Red scarf midair and Chotu’s surprised face."
+  },
+  "cast": "Chotu wearing a red scarf at the start, one small simple snowman.",
+  "prop_continuity": "Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden.",
+  "hook_text": "Where did his scarf go?",
+  "optional_caption": {
+    "text": "Where did his scarf go?",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "Wind surprise: A gust carries Chotu’s loose red scarf safely off his shoulders; the scarf floats past the camera. Chotu freezes in surprise.",
+    "Follow the red ribbon: Chotu trots along a snowy garden path following the red scarf, paws leaving tiny footprints. Use low camera and gentle snowfall.",
+    "Found it: Reveal a small snowman wearing the scarf, its plain pebble smile facing Chotu. Chotu reaches, pauses, and tilts his head.",
+    "Kindness: Chotu smiles and carefully straightens the scarf around the snowman rather than taking it back. He puts on a small green hat from a nearby bench.",
+    "Perfect picture: Wide frame: Chotu in green hat sits beside the snowman in red scarf, both framed by golden winter light. A snowflake lands on his nose."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "beat": "Wind surprise",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Shot action: A gust carries Chotu’s loose red scarf safely off his shoulders; the scarf floats past the camera. Chotu freezes in surprise.",
+      "foley": "Breeze, knitted fabric flutter."
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 7,
+      "beat": "Follow the red ribbon",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Shot action: Chotu trots along a snowy garden path following the red scarf, paws leaving tiny footprints. Use low camera and gentle snowfall.",
+      "foley": "Snow crunch, breeze."
+    },
+    {
+      "start_seconds": 7,
+      "end_seconds": 10,
+      "beat": "Found it",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Shot action: Reveal a small snowman wearing the scarf, its plain pebble smile facing Chotu. Chotu reaches, pauses, and tilts his head.",
+      "foley": "Gentle snow settling."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "beat": "Kindness",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Shot action: Chotu smiles and carefully straightens the scarf around the snowman rather than taking it back. He puts on a small green hat from a nearby bench.",
+      "foley": "Knit rustle, soft happy breath."
+    },
+    {
+      "start_seconds": 15,
+      "end_seconds": 18,
+      "beat": "Perfect picture",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Shot action: Wide frame: Chotu in green hat sits beside the snowman in red scarf, both framed by golden winter light. A snowflake lands on his nose.",
+      "foley": "Light wind, tiny sneeze."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu wearing a red scarf at the start, one small simple snowman. Red knitted scarf, snowman with twig arms, small green knitted hat, snowy garden. Sequence: 0–3s: A gust carries Chotu’s loose red scarf safely off his shoulders; the scarf floats past the camera. Chotu freezes in surprise. 3–7s: Chotu trots along a snowy garden path following the red scarf, paws leaving tiny footprints. Use low camera and gentle snowfall. 7–10s: Reveal a small snowman wearing the scarf, its plain pebble smile facing Chotu. Chotu reaches, pauses, and tilts his head. 10–15s: Chotu smiles and carefully straightens the scarf around the snowman rather than taking it back. He puts on a small green hat from a nearby bench. 15–18s: Wide frame: Chotu in green hat sits beside the snowman in red scarf, both framed by golden winter light. A snowflake lands on his nose.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed."
+  ],
+  "description": "Chotu loses his scarf and finds a little winter friend.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 5,
+    "reason": "A colorful moving prop and sweet discovery, with winter visuals that attract attention. Needs snow and scarf continuity.",
+    "validation": "Creative judgment only; not a prediction of views."
+  }
+}

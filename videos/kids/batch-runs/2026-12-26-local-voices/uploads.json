@@ -1,0 +1,26 @@
+{
+  "status": "paused_for_audio_review",
+  "daily_upload_limit_reached": true,
+  "records": [
+    {
+      "episode": "kids/animals/2026-12-26-01-duckling-splash",
+      "youtube_id": "yi5AvwlMUEE",
+      "visibility": "Private",
+      "version": "original rejected audio"
+    },
+    {
+      "episode": "kids/animals/2026-12-26-02-puppy-balloon",
+      "visibility": "Draft",
+      "title": "02 puppy balloon",
+      "version": "original rejected audio"
+    },
+    {
+      "episode": "kids/silly-food/2026-12-26-03-dancing-mango",
+      "visibility": "Draft",
+      "title": "03 dancing mango",
+      "version": "original rejected audio"
+    }
+  ],
+  "new_preview": "kids/animals/2026-12-26-01-duckling-splash/hi/revisions/audio-v2/preview-improved.mp4",
+  "note": "Do not publish original audio versions. Await Sanket audio review. No deletions."
+}

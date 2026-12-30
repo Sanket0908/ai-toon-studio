@@ -1,0 +1,148 @@
+{
+  "id": "teens-adults/emotional-stories/2026-12-28-the-second-cup",
+  "title": "The Second Cup",
+  "titles": {
+    "en": "Why Does He Pour Two Cups of Chai Every Night?",
+    "hi": "वह हर रात चाय के दो कप क्यों बनाता है?"
+  },
+  "description": {
+    "en": "Every night after work, Arjun pours two cups of chai. Tonight, someone finally knocks. An original story for adults. Not sponsored.",
+    "hi": "काम के बाद हर रात अर्जुन चाय के दो कप बनाता है। आज रात आखिर कोई दरवाज़ा खटखटाता है। बड़ों के लिए एक मौलिक कहानी। यह प्रायोजित नहीं है।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": ["hi", "en"],
+  "status": "approved",
+  "audience": "teens and adults; primary audience 18-40",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicVolume": 0.42,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "TWO CUPS. ONE PERSON.", "hi": "दो कप। एक इंसान।"}
+  },
+  "tags": ["emotionalstory", "family", "father", "shorts", "animation", "Tooniverse"],
+  "voices": {
+    "hi": {"provider": "kitten", "voice": "Priya", "speed": 0.98, "weights": "int4"},
+    "en": {"provider": "kitten", "voice": "Grace", "speed": 0.98, "weights": "int4"}
+  },
+  "characterVoices": {
+    "arjun": {
+      "hi": {"provider": "kitten", "voice": "Arjun", "speed": 0.98, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Danny", "speed": 0.98, "weights": "int4"}
+    },
+    "papa": {
+      "hi": {"provider": "kitten", "voice": "Vikram", "speed": 0.96, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Max", "speed": 0.96, "weights": "int4"}
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Every night, Arjun poured two cups of chai. He lived alone.",
+        "hi": "हर रात अर्जुन चाय के दो कप बनाता। वह अकेला रहता था।"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "arjun",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "The second cup always went cold.",
+        "hi": "दूसरा कप हमेशा ठंडा हो जाता।"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "warmly",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "His father used to wait with a second cup whenever Arjun came home late.",
+        "hi": "जब अर्जुन देर से घर आता, उसके पापा दूसरा कप लेकर इंतज़ार करते थे।"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "arjun",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.35,
+      "narration": {
+        "en": "I kept the habit. I never called him.",
+        "hi": "मैंने आदत रखी। उन्हें फ़ोन कभी नहीं किया।"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "shake",
+      "pauseAfter": 0.25,
+      "narration": {
+        "en": "Tonight, someone knocked.",
+        "hi": "आज रात किसी ने दरवाज़ा खटखटाया।"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "papa",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "You still make two cups? I came because I missed waiting with you.",
+        "hi": "अब भी दो कप? मैं आया क्योंकि तुम्हारे साथ इंतज़ार करना याद आ रहा था।"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "arjun",
+      "delivery": "relieved",
+      "mood": "happy",
+      "effect": "",
+      "camera": "right",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "This time, Papa, the second cup will not go cold.",
+        "hi": "इस बार पापा, दूसरा कप ठंडा नहीं होगा।"
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.8,
+      "narration": {
+        "en": "Sometimes love is just saving a seat, and finally sitting in it together.",
+        "hi": "कभी-कभी प्यार बस एक जगह बचाकर रखना होता है, और फिर साथ बैठ जाना।"
+      }
+    }
+  ]
+}

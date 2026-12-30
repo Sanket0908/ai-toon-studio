@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-26-penguin-snowball",
+  "title": "नन्हा पेंगुइन और भागता बर्फ़ का गोला",
+  "titles": {
+    "hi": "नन्हा पेंगुइन और भागता बर्फ़ का गोला"
+  },
+  "description": {
+    "hi": "बर्फ़ में एक छोटी सी दौड़ और दोस्ती की प्यारी कहानी।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "audience": "kids",
+  "status": "visual-only",
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "भागता बर्फ़ का गोला!"
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "tense",
+      "camera": "punch",
+      "narration": {
+        "hi": "नन्हे पेंगुइन का बर्फ़ का गोला लुढ़क गया!"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "tense",
+      "camera": "right",
+      "narration": {
+        "hi": "रुको, रुको! पेंगुइन उसके पीछे दौड़ा।"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "tense",
+      "camera": "shake",
+      "narration": {
+        "hi": "अरे! छोटा दोस्त रास्ते में है!"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "wonder",
+      "camera": "wide",
+      "narration": {
+        "hi": "जल्दी! नरम बर्फ़ का ढेर लगाकर गोले को रोक दिया।"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "camera": "punch",
+      "narration": {
+        "hi": "वाह! दोनों दोस्त सुरक्षित हैं।"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "चलो, इसी गोले से बर्फ़ का पुतला बनाते हैं।"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 7,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "मिलकर खेलने से हर दिन मज़ेदार बन जाता है!"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "माता-पिता, पसंद आया? लाइक, शेयर और सब्सक्राइब करें।"
+      },
+      "pauseAfter": 0.5
+    }
+  ]
+}

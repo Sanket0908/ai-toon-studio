@@ -1,0 +1,352 @@
+{
+  "channel": "TOONIVERSE",
+  "voices": {
+    "narrator": {
+      "en": {
+        "provider": "kokoro",
+        "voice": "am_michael",
+        "speed": 1.04
+      },
+      "hi": {
+        "provider": "kokoro",
+        "voice": "hm_omega",
+        "speed": 1.04
+      }
+    },
+    "male": {
+      "en": {
+        "provider": "kokoro",
+        "voice": "am_onyx",
+        "speed": 1.0
+      },
+      "hi": {
+        "provider": "kokoro",
+        "voice": "hm_omega",
+        "speed": 0.96
+      }
+    },
+    "female": {
+      "en": {
+        "provider": "kokoro",
+        "voice": "af_heart",
+        "speed": 1.0
+      },
+      "hi": {
+        "provider": "kokoro",
+        "voice": "hf_alpha",
+        "speed": 1.0
+      }
+    },
+    "young": {
+      "en": {
+        "provider": "kokoro",
+        "voice": "am_puck",
+        "speed": 1.05
+      },
+      "hi": {
+        "provider": "kokoro",
+        "voice": "hf_beta",
+        "speed": 1.05
+      }
+    }
+  },
+  "characters": {
+    "kabir": {
+      "rig": "kabir",
+      "voice": "male",
+      "scale": 1
+    },
+    "arjun": {
+      "rig": "kabir",
+      "voice": "male",
+      "scale": 1,
+      "casual": true
+    },
+    "meera": {
+      "rig": "meera",
+      "voice": "young",
+      "scale": 0.76
+    },
+    "tara": {
+      "rig": "child",
+      "voice": "young",
+      "scale": 0.76
+    },
+    "nani": {
+      "rig": "old",
+      "voice": "female",
+      "scale": 0.94
+    },
+    "chotu": {
+      "rig": "cat",
+      "voice": "young",
+      "scale": 0.85
+    },
+    "bunny": {
+      "rig": "rabbit",
+      "voice": "young",
+      "scale": 0.85
+    },
+    "puppy": {
+      "rig": "puppy",
+      "voice": "young",
+      "scale": 0.85
+    },
+    "robot": {
+      "rig": "robot",
+      "voice": "male",
+      "scale": 0.9
+    },
+    "papa": {
+      "rig": "papa",
+      "voice": "male",
+      "scale": 1.05,
+      "casual": true
+    },
+    "beta": {
+      "rig": "beta",
+      "voice": "young",
+      "scale": 0.82,
+      "casual": true
+    }
+  },
+  "backgrounds": [
+    "space",
+    "earth",
+    "future",
+    "sunset",
+    "moon",
+    "mars",
+    "forest",
+    "home",
+    "ocean",
+    "snow",
+    "diagram",
+    "night"
+  ],
+  "props": [
+    "earth",
+    "venus",
+    "sun",
+    "moon",
+    "mars",
+    "saturn",
+    "purple",
+    "blackhole",
+    "ship",
+    "cake",
+    "clock",
+    "drawing",
+    "star",
+    "heart",
+    "gift",
+    "ball",
+    "tree",
+    "book",
+    "key",
+    "umbrella",
+    "crystal"
+  ],
+  "actions": [
+    "idle",
+    "enter",
+    "exit",
+    "walk",
+    "jump",
+    "wave",
+    "dance",
+    "shake",
+    "point",
+    "hold",
+    "float"
+  ],
+  "emotions": [
+    "happy",
+    "joy",
+    "sad",
+    "shock"
+  ],
+  "effects": [
+    "",
+    "alarm",
+    "launch",
+    "magic",
+    "happy",
+    "pop",
+    "heat",
+    "boing"
+  ],
+  "music": [
+    "wonder",
+    "tense",
+    "happy",
+    "none"
+  ],
+  "visualEffects": [
+    "none",
+    "sparkles",
+    "hearts",
+    "confetti",
+    "rain",
+    "snow",
+    "bubbles"
+  ],
+  "positions": [
+    "top",
+    "bottom",
+    "left",
+    "center",
+    "right"
+  ],
+  "voiceProfile": "natural",
+  "naturalVoices": {
+    "narrator": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+        "name": "George",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "iP95p4xoKVk53GoZ742B",
+        "name": "Chris",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "male": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "female": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "young": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    }
+  },
+  "naturalCharacterVoices": {
+    "meera": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "tara": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "bunny": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    },
+    "chotu": {
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5
+      },
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5
+      }
+    }
+  },
+  "geminiVoices": {
+    "model": "gemini-3.8-flash-tts",
+    "roles": {
+      "narrator": "Iapetus",
+      "male": "Achird",
+      "female": "Sulafat",
+      "young": "Puck"
+    },
+    "characters": {
+      "papa": "Algenib",
+      "arjun": "Achird",
+      "kabir": "Achird",
+      "nani": "Gacrux",
+      "meera": "Aoede",
+      "tara": "Aoede",
+      "bunny": "Aoede"
+    }
+  }
+}

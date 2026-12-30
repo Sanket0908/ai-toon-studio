@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-26-02-chotu-giant-bubble",
+  "audience": "all_ages_visual",
+  "format": "ai_video_micro",
+  "series": "kitten-chotu",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg"
+  },
+  "slug": "chotu-giant-bubble",
+  "hero": "Chotu the kitten",
+  "uses_reference": true,
+  "title": "Poor Kitten Trapped In Giant Bubble! 😱🎈 #shorts",
+  "hook_text": "Don't touch the thorn! 😱🎈",
+  "video_prompt": "Pixar style 3D animation, vertical 9:16 framing. In the first 5 seconds, on a sunlit cobblestone alley, the orange tabby kitten from <IMAGE_0> blows a giant soap bubble that wraps around him and lifts him off the ground; he floats five feet up inside the bubble, eyes wide, paws pressing the soapy walls. In the middle 5 seconds, wind carries the bubble straight toward a rose bush with one huge sharp thorn; Chotu paddles desperately inside, nudging the bubble just past the thorn by a hair. In the final 5 seconds, the bubble drifts over an open laundry basket of soft white towels, pops into sparkles, and Chotu drops safely onto the towels, then sits up and puffs his chest proudly. Bright cheerful lighting, suspense then delight.",
+  "description": "Chotu's playful curiosity leads to a heart-stopping floating adventure!\nWatch how this clever kitten lands safely on his feet.\n#chotu #kitten #funnycats #animation #cutepets",
+  "tags": [
+    "pixar 3d",
+    "kitten",
+    "chotu",
+    "cat shorts",
+    "funny cat",
+    "cartoon",
+    "adventure",
+    "cute kitten",
+    "3d cartoon"
+  ],
+  "self_score": {
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 9
+  },
+  "review": {
+    "slug": "chotu-giant-bubble",
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 9
+  }
+}

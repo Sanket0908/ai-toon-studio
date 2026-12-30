@@ -1,0 +1,122 @@
+{
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.42,
+  "voiceProfile": "kitten",
+  "id": "kids/science/2026-12-26-05-rainbow-cloud",
+  "title": "बारिश के बाद इंद्रधनुष कैसे बनता है? 🌈",
+  "titles": {
+    "hi": "बारिश के बाद इंद्रधनुष कैसे बनता है? 🌈"
+  },
+  "description": {
+    "hi": "छोटा बादल बच्चों को रंगीन इंद्रधनुष का रहस्य दिखाता है। धूप और बारिश की बूँदों से इंद्रधनुष कैसे बनता है, जानें।"
+  },
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "strictVoice": true,
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "इंद्रधनुष का जादू?"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "kids",
+    "scienceforkids",
+    "hindicartoon",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "अरे! बारिश में इतने सारे रंग कहाँ छुपे हैं?"
+      },
+      "pauseAfter": 0.9
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "delivery": "gentle",
+      "mood": "wonder",
+      "effect": "wind",
+      "camera": "wide",
+      "narration": {
+        "hi": "छोटा बादल बरसा। फिर बारिश हल्की हुई।"
+      },
+      "pauseAfter": 1.0
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "देखो! बादल के पीछे से सूरज चमक उठा!"
+      },
+      "pauseAfter": 1.1
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "सूरज की सफेद रोशनी नन्ही बूँद में घुसी।"
+      },
+      "pauseAfter": 1.2
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "wonder",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "shake",
+      "narration": {
+        "hi": "बूँद ने रोशनी को मोड़ा। रंग अलग हो गए!"
+      },
+      "pauseAfter": 1.4
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "लाल, नारंगी, पीला, हरा, नीला, जामुनी!"
+      },
+      "pauseAfter": 1.3
+    },
+    {
+      "n": 7,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "narration": {
+        "hi": "धूप और बूँदें मिलें, तो इंद्रधनुष बन सकता है!"
+      },
+      "pauseAfter": 1.5
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "kids/learning/2026-12-26-08-robot-shapes",
+  "title": "रोबोट ने बनाए मज़ेदार आकार! 🤖",
+  "titles": {
+    "hi": "रोबोट ने बनाए मज़ेदार आकार! 🤖"
+  },
+  "description": {
+    "hi": "नन्हा रोबोट रंगीन पेंसिल से गोल, त्रिकोण और चौकोर बनाना सीखता है, फिर उनसे एक प्यारा घर बनाता है।"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "गोल? चौकोर?"
+    }
+  },
+  "tags": [
+    "आकार",
+    "हिंदी कार्टून",
+    "learnshapes",
+    "robot",
+    "kids",
+    "Tooniverse"
+  ],
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.45,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "robot",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "ओह! मेरा गोल तो आलू जैसा बन गया!"
+      },
+      "pauseAfter": 1.433
+    },
+    {
+      "n": 2,
+      "speaker": "robot",
+      "delivery": "curious",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "गोल आकार में कोई कोना नहीं होता। फिर से कोशिश!"
+      },
+      "pauseAfter": 1.433
+    },
+    {
+      "n": 3,
+      "speaker": "robot",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "एकदम गोल! अब इसके अंदर प्यारी मुस्कान बनाऊँ।"
+      },
+      "pauseAfter": 1.333
+    },
+    {
+      "n": 4,
+      "speaker": "robot",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "hi": "ये तीन सीधी रेखाएँ और तीन कोने। ये त्रिकोण है!"
+      },
+      "pauseAfter": 1.633
+    },
+    {
+      "n": 5,
+      "speaker": "robot",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "चार बराबर भुजाएँ, चार कोने। ये चौकोर है!"
+      },
+      "pauseAfter": 1.633
+    },
+    {
+      "n": 6,
+      "speaker": "robot",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "punch",
+      "narration": {
+        "hi": "गोल सूरज, त्रिकोण छत, चौकोर दीवार। चलो घर बनाएँ!"
+      },
+      "pauseAfter": 1.433
+    },
+    {
+      "n": 7,
+      "speaker": "robot",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "वाह! मेरा रंगीन घर बन गया। तुम भी आकार ढूँढो!"
+      },
+      "pauseAfter": 1.2
+    }
+  ]
+}

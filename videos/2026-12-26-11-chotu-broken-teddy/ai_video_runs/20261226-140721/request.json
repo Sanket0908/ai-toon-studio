@@ -1,0 +1,9 @@
+{
+  "model": "ltx-2.3-mlx-q4",
+  "image": "/Users/sanket/personal/ai-toon-studio/videos/2026-12-26-11-chotu-broken-teddy/art/shot-01.jpg",
+  "prompt": "Chotu tilts his head gently toward the small cream bunny, whose eyes lower toward the torn teddy. Bunny hugs the damaged teddy close, one subtle sniff, ears lower. Slow gentle push-in. Preserve the exact kitten and bunny faces, wardrobe, fur and plush toy from the reference. Warm cinematic workshop lighting; no new objects or cuts.",
+  "frames": 49,
+  "width": 320,
+  "height": 576,
+  "seed": 43
+}

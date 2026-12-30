@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-26-02-puppy-balloon",
+  "title": "पप्पी ने लौटाया खोया गुब्बारा! 🎈🐶",
+  "titles": {
+    "hi": "पप्पी ने लौटाया खोया गुब्बारा! 🎈🐶"
+  },
+  "description": {
+    "hi": "हवा में उड़ते गुब्बारे को पप्पी एक नीची टहनी से पकड़ता है और उदास खरगोश को वापस देता है।"
+  },
+  "thumbnail": {
+    "shot": 2,
+    "text": {
+      "hi": "गुब्बारा कहाँ गया?"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "animalcartoon",
+    "kids",
+    "friendship",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "bunny",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "launch",
+      "camera": "shake",
+      "narration": {
+        "hi": "अरे नहीं! मेरा लाल गुब्बारा उड़ गया!"
+      },
+      "pauseAfter": 0.9
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "right",
+      "narration": {
+        "hi": "रुको! देखो, वह फूलों के ऊपर से जा रहा है!"
+      },
+      "pauseAfter": 1
+    },
+    {
+      "n": 3,
+      "speaker": "chotu",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "boing",
+      "camera": "left",
+      "narration": {
+        "hi": "गुब्बारे की डोरी तो छोटी झाड़ी में फँस गई!"
+      },
+      "pauseAfter": 0.9
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "मिल गया! धीरे से डोरी पकड़ लेता हूँ।"
+      },
+      "pauseAfter": 1.2
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "delivery": "sad",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "wide",
+      "narration": {
+        "hi": "मेरा प्यारा गुब्बारा कहाँ चला गया?"
+      },
+      "pauseAfter": 1
+    },
+    {
+      "n": 6,
+      "speaker": "chotu",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "ये लो दोस्त! तुम्हारा लाल गुब्बारा वापस आ गया!"
+      },
+      "pauseAfter": 1
+    },
+    {
+      "n": 7,
+      "speaker": "bunny",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "धन्यवाद पप्पी! तुम बहुत अच्छे दोस्त हो।"
+      },
+      "pauseAfter": 1.2
+    },
+    {
+      "n": 8,
+      "speaker": "chotu",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "hi": "जिसकी चीज़ हो, उसे लौटाना सबसे अच्छा काम है!"
+      },
+      "pauseAfter": 0.8
+    }
+  ]
+}

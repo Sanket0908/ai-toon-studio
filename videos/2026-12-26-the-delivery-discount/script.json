@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-26-the-delivery-discount",
+  "title": "When the food delivery app says you saved money 😂",
+  "background": "livingroom",
+  "languages": [
+    "en"
+  ],
+  "hook": {
+    "en": "When you \"save\" money 😂"
+  },
+  "cast": {
+    "papa": "papa",
+    "beta": "beta"
+  },
+  "audience": "teens_desi_comedy",
+  "format": "short",
+  "description": "A suspiciously expensive food delivery discount and one very confused dad. Original Tooniverse animated comedy. #Shorts #Animation #Tooniverse",
+  "tags": [
+    "animated comedy",
+    "family comedy",
+    "food delivery",
+    "Tooniverse",
+    "shorts"
+  ],
+  "lines": [
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "You spent thirty dollars on dinner? We have food at home!"
+      }
+    },
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "Dad, the app gave me five dollars off if I spent thirty."
+      }
+    },
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "So you spent thirty dollars to save five dollars?"
+      }
+    },
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "Exactly. I'm very good with money."
+      },
+      "pauseAfter": 0.6
+    },
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "Great. Tomorrow you're cooking. Think how much you'll save!"
+      }
+    },
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "Wait. Is there a coupon for washing dishes?"
+      },
+      "pauseAfter": 0.8
+    }
+  ]
+}

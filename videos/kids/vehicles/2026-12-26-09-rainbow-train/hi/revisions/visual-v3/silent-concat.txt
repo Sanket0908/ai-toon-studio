@@ -1,0 +1,2 @@
+file '/Users/sanket/personal/ai-toon-studio/videos/kids/vehicles/2026-12-26-09-rainbow-train/hi/revisions/visual-v3/silent.mp4'
+file '/Users/sanket/personal/ai-toon-studio/videos/kids/vehicles/2026-12-26-09-rainbow-train/hi/parent-endcard.mp4'

@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-26-choti-si-daya",
+  "title": "छोटी सी दया | नन्ही गिलहरी और चिड़िया 🌧️",
+  "format": "remotion_illustrated_2d",
+  "audience": "original family-friendly moral tale; review individual audience classification",
+  "languages": [
+    "hi"
+  ],
+  "runtime_seconds": 22,
+  "series": "Forest Friends",
+  "characters": [
+    "Mili, orange squirrel with curled tail",
+    "Piku, teal sparrow"
+  ],
+  "beats": [
+    "Rain: Mili notices a hungry shivering sparrow",
+    "Mili looks at her one remaining acorn",
+    "Mili offers it and makes a leaf shelter",
+    "Rain clears, Piku flies away and returns with a flower",
+    "The two become friends"
+  ],
+  "audio": "Original locally synthesized Hindi narration and original procedural rain/foley. No music.",
+  "engine": "engines/video/render-illustrated.mjs",
+  "narration": [
+    {
+      "start": 0.32,
+      "text": "बारिश में नन्ही चिड़िया भूखी थी।"
+    },
+    {
+      "start": 4.04,
+      "text": "गिलहरी के पास बस एक अखरोट था।"
+    },
+    {
+      "start": 7.92,
+      "text": "फिर भी उसने अपना खाना बाँट दिया।"
+    },
+    {
+      "start": 13,
+      "text": "बारिश थमी, तो चिड़िया एक फूल लाई।"
+    },
+    {
+      "start": 17.52,
+      "text": "छोटी सी दया, बड़ी दोस्ती बन गई।"
+    }
+  ]
+}

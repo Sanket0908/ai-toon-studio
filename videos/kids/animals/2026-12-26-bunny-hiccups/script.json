@@ -1,0 +1,113 @@
+{
+  "title": "Bunny's Bouncy Hiccups",
+  "titles": {
+    "en": "Every Hiccup Makes Bunny Bounce! 🐰",
+    "hi": "हर हिचकी पर खरगोश उछल गया! 🐰"
+  },
+  "description": {
+    "en": "Bunny has hiccups that send him higher and higher.",
+    "hi": "खरगोश को ऐसी हिचकियाँ आ रही हैं कि वो और ऊँचा उछलता जाता है।"
+  },
+  "thumbnail": {
+    "shot": 3,
+    "text": {
+      "en": "HIC! HIC! HIC!",
+      "hi": "हिक! हिक! हिक!"
+    }
+  },
+  "tags": [
+    "funnyanimals",
+    "bunny",
+    "kids",
+    "cartoon",
+    "Tooniverse"
+  ],
+  "id": "2026-12-26-bunny-hiccups",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "bunny",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "boing",
+      "narration": {
+        "en": "Hic! Oh! My hiccups make me bounce!",
+        "hi": "हिक! अरे! हिचकी आते ही मैं उछल जाती हूँ!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "delivery": "curious",
+      "mood": "happy",
+      "effect": "pop",
+      "narration": {
+        "en": "Try to scare them away. Boo!",
+        "hi": "चलो, हिचकी को डराते हैं। बू!"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "bunny",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "boing",
+      "narration": {
+        "en": "Hic! Now I'm up in a tree!",
+        "hi": "हिक! अब तो मैं पेड़ पर पहुँच गई!"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "magic",
+      "narration": {
+        "en": "There's a carrot up there!",
+        "hi": "वहाँ ऊपर तो एक गाजर है!"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "delivery": "happily",
+      "mood": "happy",
+      "effect": "happy",
+      "narration": {
+        "en": "Yum! I love these hiccups! Hic! Catch me!",
+        "hi": "मज़ा आ गया! मुझे ये हिचकियाँ बहुत पसंद हैं! हिक! मुझे पकड़ो!"
+      }
+    }
+  ],
+  "characterVoices": {
+    "bunny": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  }
+}

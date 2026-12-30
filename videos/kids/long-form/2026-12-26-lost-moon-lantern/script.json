@@ -1,0 +1,429 @@
+{
+  "id": "kids/long-form/2026-12-26-lost-moon-lantern",
+  "title": "Chotu and the Lost Moon Lantern",
+  "titles": {
+    "hi": "छोटू की चाँद वाली लालटेन कहाँ गई? | बच्चों की कहानी 🌙"
+  },
+  "description": {
+    "hi": "चाँद उत्सव से पहले छोटू की हाथ से बनाई सुनहरी लालटेन गायब हो जाती है। बनी और उल्लू दादी के साथ सुराग ढूँढने की प्यारी कहानी। धैर्य, दोस्ती और सहयोग सीखें।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "nativeLandscape": true,
+  "aspect": "16:9",
+  "languages": [
+    "hi"
+  ],
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.55,
+  "status": "rendered",
+  "thumbnail": {
+    "shot": 19,
+    "text": {
+      "hi": "लालटेन कहाँ गई?"
+    }
+  },
+  "tags": [
+    "HindiCartoon",
+    "HindiKahani",
+    "KidsStory",
+    "Chotu",
+    "Friendship",
+    "Tooniverse"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "alarm",
+      "camera": "punch",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "अरे! चाँद उत्सव शुरू होने वाला था। लेकिन सबसे चमकदार चाँद की लालटेन गायब हो गई!"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "missing"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "right",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "अभी तो यह यहीं लटक रही थी! अब पूरा गाँव उजाले के बिना कैसे सज पाएगा?"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "empty"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "सुबह छोटू ने सुनहरे कागज़ और चमकती बत्तियों से यह सुंदर लालटेन बनाई थी।"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "flashback"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "देखो! दरवाज़े पर नीला फीता अटका है। यह तो हमारी लालटेन का फीता है!"
+      },
+      "visual": {
+        "area": "lane",
+        "beat": "ribbon"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "right",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "मैं भी मदद करूँगा! हम मिलकर सुराग ढूँढेंगे, और अंधेरा होने से पहले लौट आएँगे।"
+      },
+      "visual": {
+        "area": "lane",
+        "beat": "buddy"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "दोनों रंगीन पत्थरों वाले रास्ते पर चलने लगे। हवा पत्तों को सरसराकर हिला रही थी।"
+      },
+      "visual": {
+        "area": "forest",
+        "beat": "walk"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "वहाँ चमक रही है कोई चीज़! क्या वह हमारी लालटेन है? जल्दी देखो!"
+      },
+      "visual": {
+        "area": "forest",
+        "beat": "false1"
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "bunny",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "नहीं छोटू, वह नन्हे जुगनुओं का झुंड है। लेकिन ये हमें रास्ता दिखा सकते हैं!"
+      },
+      "visual": {
+        "area": "forest",
+        "beat": "fireflies"
+      }
+    },
+    {
+      "n": 9,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "जुगनुओं के पीछे चलते हुए दोस्त शांत तालाब तक पहुँचे। पानी पर गोल सुनहरी चमक दिखी।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "approach"
+      }
+    },
+    {
+      "n": 10,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "punch",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "मिल गई! लेकिन रुको, वह तो असली चाँद का पानी में दिखता प्रतिबिंब है।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "reflection"
+      }
+    },
+    {
+      "n": 11,
+      "speaker": "nani",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "right",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "हू हू! मैंने एक सुनहरी चीज़ हवा में उड़ते देखी थी। वह पुराने पुल की ओर गई।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "owl"
+      }
+    },
+    {
+      "n": 12,
+      "speaker": "bunny",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "left",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "धन्यवाद उल्लू दादी! हम इस मज़बूत पुल से धीरे धीरे पार जाएँगे।"
+      },
+      "visual": {
+        "area": "bridge",
+        "beat": "cross"
+      }
+    },
+    {
+      "n": 13,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "पुल की रेलिंग पर चमकीला सुनहरा कागज़ अटका था। छोटू को नया सुराग मिल गया!"
+      },
+      "visual": {
+        "area": "bridge",
+        "beat": "clue2"
+      }
+    },
+    {
+      "n": 14,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "हम सही जगह जा रहे हैं। देखो, ऊपर पहाड़ी पर और भी चमक दिख रही है!"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "uphill"
+      }
+    },
+    {
+      "n": 15,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "alarm",
+      "camera": "shake",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "तभी तेज़ हवा चलने लगी। उड़ते पत्तों ने सारे निशान ढक दिए। रास्ता भी धुँधला गया।"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "wind"
+      }
+    },
+    {
+      "n": 16,
+      "speaker": "bunny",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "अब क्या करें? लालटेन नहीं मिली तो उत्सव की रोशनी कौन जलाएगा?"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "sad"
+      }
+    },
+    {
+      "n": 17,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "हार नहीं मानेंगे! हम रुककर सुनेंगे। शायद हवा में लालटेन की छोटी घंटी सुनाई दे।"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "comfort"
+      }
+    },
+    {
+      "n": 18,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "right",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "टुन टुन! पास के बगीचे की घंटी बजी। फिर सुनहरी चमक एक झाड़ी के पीछे से निकली।"
+      },
+      "visual": {
+        "area": "shed",
+        "beat": "bell"
+      }
+    },
+    {
+      "n": 19,
+      "speaker": "bunny",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "छोटू! वह रही हमारी लालटेन! उसका फीता छोटी डाली में उलझा हुआ है।"
+      },
+      "visual": {
+        "area": "clearing",
+        "beat": "reveal"
+      }
+    },
+    {
+      "n": 20,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "डाली के नीचे ज़मीन फिसलन वाली है। हम खींचातानी नहीं करेंगे। उल्लू दादी, मदद करेंगी?"
+      },
+      "visual": {
+        "area": "clearing",
+        "beat": "plan"
+      }
+    },
+    {
+      "n": 21,
+      "speaker": "nani",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "ज़रूर! मैं ऊपर से फीता खोल देती हूँ। तुम दोनों नीचे खड़े होकर लालटेन संभालना।"
+      },
+      "visual": {
+        "area": "clearing",
+        "beat": "rescue"
+      }
+    },
+    {
+      "n": 22,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "shake",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "उल्लू दादी ने फीता खोला। लालटेन धीरे नीचे आई, और दोनों दोस्तों ने उसे थाम लिया!"
+      },
+      "visual": {
+        "area": "clearing",
+        "beat": "catch"
+      }
+    },
+    {
+      "n": 23,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "वाह! बत्तियाँ अब भी जल रही हैं। सबने मिलकर काम किया, तभी यह वापस मिली।"
+      },
+      "visual": {
+        "area": "clearing",
+        "beat": "light"
+      }
+    },
+    {
+      "n": 24,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "left",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "छोटू, बनी और उल्लू दादी गाँव लौट आए। दूर से ही उनकी सुनहरी रोशनी दिख रही थी।"
+      },
+      "visual": {
+        "area": "lane",
+        "beat": "return"
+      }
+    },
+    {
+      "n": 25,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 1.0,
+      "narration": {
+        "hi": "सबने खुशी से तालियाँ बजाईं। लालटेन फिर अपनी जगह चमकने लगी, और उत्सव रंगीन हो गया!"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "finale"
+      }
+    },
+    {
+      "n": 26,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.6,
+      "narration": {
+        "hi": "आज हमने सीखा, ध्यान से देखो, धैर्य रखो और दोस्तों की मदद करो। मिलकर हर मुश्किल आसान होती है!"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "moral"
+      }
+    }
+  ]
+}

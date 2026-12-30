@@ -1,0 +1,68 @@
+{
+  "women_family_drama": {
+    "label": "Women 25-55 — family drama kahani",
+    "active": true,
+    "languages": ["hi", "ta"],
+    "formats": ["long"],
+    "length_seconds": [900, 1800],
+    "tone": "emotional, dramatic, moral payoff, injustice then reversal of fortune",
+    "themes": ["saas-bahu", "poor vs rich", "sasural", "orphan", "winter/poverty", "kismat palat gayi", "greedy relatives"],
+    "dialogue": "heavy narration + dialogue",
+    "made_for_kids": false,
+    "trend_keywords": ["kahani", "कहानी", "bahu", "बहू", "saas", "सास", "sasural", "garib", "गरीब", "moral story", "anath", "अनाथ", "शादी"],
+    "queries": ["hindi kahani animated ai", "saas bahu cartoon story", "garib parivar kahani cartoon"]
+  },
+  "teens_desi_comedy": {
+    "label": "Teens & young adults — relatable desi comedy",
+    "active": true,
+    "languages": ["hi", "en"],
+    "formats": ["short"],
+    "length_seconds": [20, 50],
+    "tone": "relatable, punchy, one twist, punchline in last 3 seconds",
+    "themes": ["exams/results", "strict dad", "relatives", "Sharma ji ka beta", "phone/wifi", "school/college", "siblings"],
+    "dialogue": "fast dialogue, 4-6 lines",
+    "made_for_kids": false,
+    "trend_keywords": ["relatable", "desi", "indian famil", "father", "papa", "mummy", "school", "exam", "rishtedar", "comedy"],
+    "queries": ["desi family relatable animation shorts", "indian parents funny animation", "when your dad animation"]
+  },
+  "all_ages_visual": {
+    "label": "All ages (kids watch too) — funny animals & slapstick, no dialogue",
+    "active": true,
+    "languages": ["none"],
+    "formats": ["short"],
+    "length_seconds": [10, 40],
+    "tone": "visual gags, cute, surprising, loopable, no words needed",
+    "themes": ["funny animals", "cat/dog fails", "baby boss", "food chaos", "tiny creature big problem"],
+    "dialogue": "none — sound effects and music only",
+    "made_for_kids": false,
+    "rules": "Family-friendly but not child-directed: no nursery rhymes, no 'for kids' in title/tags, no toddler-style thumbnails.",
+    "trend_keywords": ["funny animal", "cat", "kitten", "dog", "baby", "ant", "cute", "🐱", "🐾"],
+    "queries": ["funny animal animation shorts", "ai cat funny story shorts", "cute 3d animation funny shorts"]
+  },
+  "men_action_horror": {
+    "label": "Men 25-55 — action, horror, satire",
+    "active": true,
+    "languages": ["hi", "en"],
+    "formats": ["short", "long"],
+    "length_seconds": [45, 900],
+    "tone": "suspense, twist ending, dark humor, high stakes",
+    "themes": ["village horror", "bhoot/chudail", "heist", "survival", "revenge", "political/office satire"],
+    "dialogue": "narration-led with key dialogue",
+    "made_for_kids": false,
+    "trend_keywords": ["horror", "हॉरर", "bhoot", "भूत", "chudail", "चुड़ैल", "action", "revenge", "रहस्य", "16+"],
+    "queries": ["hindi horror cartoon story", "ai horror animation hindi", "action animated short film ai"]
+  },
+  "seniors_devotional": {
+    "label": "Seniors 55+ — devotional, village life, nostalgia",
+    "active": false,
+    "languages": ["hi", "kn", "ta"],
+    "formats": ["long"],
+    "length_seconds": [600, 1800],
+    "tone": "calm, respectful, wisdom, devotion",
+    "themes": ["mythology", "village life", "old times", "bhakti stories"],
+    "dialogue": "narration",
+    "made_for_kids": false,
+    "trend_keywords": ["bhakti", "भक्ति", "pauranik", "mythology", "gaon", "गांव"],
+    "queries": ["pauranik katha animation", "gaon ki kahani animation"]
+  }
+}

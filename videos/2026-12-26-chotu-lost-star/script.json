@@ -1,0 +1,178 @@
+{
+  "title": "Chotu and the Lost Star",
+  "titles": {
+    "en": "Chotu and the Lost Star",
+    "hi": "छोटू और खोया हुआ तारा"
+  },
+  "description": {
+    "en": "Chotu finds a little star in the forest and helps it find its way home.",
+    "hi": "छोटू को जंगल में एक छोटा तारा मिलता है और वो उसे घर पहुँचने में मदद करता है।"
+  },
+  "format": "canvas_cartoon",
+  "film": "story",
+  "aspect": "9:16",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "thumbnail": {
+    "shot": 2,
+    "text": {
+      "en": "WHERE DID THE STAR GO?",
+      "hi": "तारा कहाँ गया?"
+    }
+  },
+  "tags": [
+    "animation",
+    "story",
+    "Tooniverse"
+  ],
+  "sources": [],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "narration": {
+        "en": "One evening, a tiny star fell right in front of Chotu.",
+        "hi": "एक शाम, एक छोटा सा तारा छोटू के ठीक सामने आ गिरा।"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [
+          {
+            "character": "chotu",
+            "action": "enter",
+            "emotion": "shock"
+          }
+        ],
+        "props": [
+          {
+            "type": "star"
+          }
+        ],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "pop",
+      "narration": {
+        "en": "Don't cry, little star. I'll help you get home!",
+        "hi": "छोटे तारे, रो मत। मैं तुम्हें घर पहुँचाऊँगा!"
+      },
+      "stage": {
+        "background": "forest",
+        "actors": [
+          {
+            "character": "chotu",
+            "action": "point",
+            "emotion": "happy"
+          }
+        ],
+        "props": [
+          {
+            "type": "star"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "meera",
+      "mood": "wonder",
+      "effect": "launch",
+      "narration": {
+        "en": "My little rocket can take us both into space!",
+        "hi": "मेरा छोटा रॉकेट हम दोनों को अंतरिक्ष में ले जा सकता है!"
+      },
+      "stage": {
+        "background": "earth",
+        "actors": [
+          {
+            "character": "meera",
+            "action": "wave",
+            "emotion": "joy"
+          },
+          {
+            "character": "chotu",
+            "action": "jump",
+            "emotion": "happy"
+          }
+        ],
+        "props": [
+          {
+            "type": "ship"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "magic",
+      "narration": {
+        "en": "Back among its friends, the star shone brighter than ever.",
+        "hi": "अपने दोस्तों के पास पहुँचकर तारा पहले से भी ज़्यादा चमकने लगा।"
+      },
+      "stage": {
+        "background": "space",
+        "actors": [
+          {
+            "character": "chotu",
+            "action": "float",
+            "emotion": "joy"
+          },
+          {
+            "character": "meera",
+            "action": "wave",
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "type": "star"
+          },
+          {
+            "type": "moon"
+          }
+        ],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "happy",
+      "narration": {
+        "en": "That night, Chotu looked up, and his new friend blinked back at him.",
+        "hi": "उस रात छोटू ने ऊपर देखा, और उसके नए दोस्त ने उसे देखकर आँख मारी।"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [
+          {
+            "character": "chotu",
+            "action": "dance",
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "type": "star"
+          }
+        ],
+        "fx": "hearts"
+      }
+    }
+  ],
+  "status": "rendered",
+  "id": "2026-12-26-chotu-lost-star"
+}

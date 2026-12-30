@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-26-kitten-uniform",
+  "title": "Poor kitten was laughed at... then this happened 😭",
+  "audience": "all_ages_visual",
+  "format": "ai_video",
+  "languages": ["none"],
+  "series": "kitten-rags-to-riches",
+  "beats": [
+    "Kitten in torn shirt laughed at by rich cats at school gate",
+    "Kitten works hard at a fish shop, coins fill a jar",
+    "Kitten arrives in a new uniform, bullies shocked"
+  ],
+  "art": { "reference": "art/kitten_ref.jpg" },
+  "generator": "grok-imagine, 15s, 9:16, reference-to-video"
+}

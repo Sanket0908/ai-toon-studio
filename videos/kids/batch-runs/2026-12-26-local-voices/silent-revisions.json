@@ -1,0 +1,65 @@
+{
+  "completed": [
+    {
+      "episode": "kids/animals/2026-12-26-01-duckling-splash",
+      "file": "videos/kids/animals/2026-12-26-01-duckling-splash/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.366667
+    },
+    {
+      "episode": "kids/animals/2026-12-26-02-puppy-balloon",
+      "file": "videos/kids/animals/2026-12-26-02-puppy-balloon/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 37.7
+    },
+    {
+      "episode": "kids/silly-food/2026-12-26-03-dancing-mango",
+      "file": "videos/kids/silly-food/2026-12-26-03-dancing-mango/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.366667
+    },
+    {
+      "episode": "kids/silly-food/2026-12-26-04-sharing-cupcake",
+      "file": "videos/kids/silly-food/2026-12-26-04-sharing-cupcake/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.366667
+    },
+    {
+      "episode": "kids/science/2026-12-26-05-rainbow-cloud",
+      "file": "videos/kids/science/2026-12-26-05-rainbow-cloud/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 37.633333
+    },
+    {
+      "episode": "kids/science/2026-12-26-06-sunflower-seed",
+      "file": "videos/kids/science/2026-12-26-06-sunflower-seed/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 41.033333
+    },
+    {
+      "episode": "kids/dolls/2026-12-26-07-rainy-treasure-hunt",
+      "file": "videos/kids/dolls/2026-12-26-07-rainy-treasure-hunt/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 40.3
+    },
+    {
+      "episode": "kids/learning/2026-12-26-08-robot-shapes",
+      "file": "videos/kids/learning/2026-12-26-08-robot-shapes/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.366667
+    },
+    {
+      "episode": "kids/vehicles/2026-12-26-09-rainbow-train",
+      "file": "videos/kids/vehicles/2026-12-26-09-rainbow-train/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.4
+    },
+    {
+      "episode": "kids/animals/2026-12-26-10-elephant-tree",
+      "file": "videos/kids/animals/2026-12-26-10-elephant-tree/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 36.3
+    },
+    {
+      "episode": "kids/long-form/2026-12-26-lost-moon-lantern",
+      "file": "videos/kids/long-form/2026-12-26-lost-moon-lantern/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 172.233333
+    },
+    {
+      "episode": "kids/long-form/2026-12-26-village-festival-mystery",
+      "file": "videos/kids/long-form/2026-12-26-village-festival-mystery/hi/revisions/visual-v3/silent-preview.mp4",
+      "duration": 161.833333
+    }
+  ],
+  "errors": []
+}

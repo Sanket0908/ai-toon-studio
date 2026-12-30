@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-26-11-chotu-broken-teddy",
+  "title": "The Kitten Who Fixed a Broken Teddy 🧸🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 32,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "Close-up of a small cream bunny holding a brown teddy with its blue heart patch hanging loose; Chotu’s concerned eyes enter the frame. Keep the tear in focus.",
+    "thumbnail_direction": "Chotu looks at the teddy with its loose seam, bunny visibly worried. No extra text."
+  },
+  "cast": "Chotu (exact reference orange tabby), small cream rabbit in a pale blue sweater, tan teddy with a blue heart patch.",
+  "prop_continuity": "Teddy with one loose arm seam, heart-shaped blue fabric patch, small wooden worktable.",
+  "hook_text": "Its favorite teddy was broken.",
+  "optional_caption": {
+    "text": "Its favorite teddy was broken.",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "opening: Chotu tilts his head gently toward the small cream bunny, whose eyes lower toward the torn teddy. Bunny hugs the damaged teddy close, one subtle sniff, ears lower. Slow gentle push-in. Preserve the exact kitten and bunny faces, wardrobe, fur and plush toy from the reference. Warm cinematic workshop lighting; no new objects or cuts.",
+    "tear-close-up: Close-up of the small cream bunny’s paws gently holding the tan teddy by its torn shoulder. Bunny blinks sadly, paw lightly brushes the loose fabric; keep stuffing and tear unchanged. Soft cinematic light, steady lens.",
+    "reassurance: Chotu gives the bunny a gentle reassuring pat on the shoulder. Bunny looks up toward Chotu, eyes soften. Teddy stays held in bunny’s paws. Preserve natural paws, faces and clothing.",
+    "inspect-bear: Chotu gently turns the torn teddy toward himself, notices the loose seam, then looks toward the table. Bunny waits softly blurred behind. Deliberate subtle paw movements; preserve the single bear and exact faces.",
+    "find-patch: Chotu looks into the open wooden drawer of fabric scraps and gently puts a paw on the small blue heart patch. His eyes brighten. Teddy's torn left arm stays visible beside him; no new objects.",
+    "choose-patch: Chotu carefully lifts the tiny blue heart fabric patch a little above the torn teddy and looks down with hopeful concentration. Keep the patch loose and the seam torn at this moment. Stable camera.",
+    "waiting-bunny: Bunny sits on the bench with paws clasped, briefly looks toward Chotu working in the blurred background, then blinks with a hopeful smile. Keep exact faces and room.",
+    "blue-heart-repair: Chotu softly smooths the already sewn blue heart patch on the repaired teddy arm with a furry paw, blinking proudly. Teddy stays still and unchanged, tactile stitches, tiny fur movement. No sewing tools; match cut from earlier torn bear.",
+    "surprise-return: Chotu gently offers the repaired teddy to the happy bunny, whose eyes widen and smile grows. Bunny reaches toward it. Exact reference positions, stable heart patch, one teddy only, no extra limbs.",
+    "handoff-detail: Close-up of both characters' furry paws gently holding the single repaired teddy. Bunny's paws draw him a little closer while Chotu loosens his hold. Blue heart remains unchanged, smile in background.",
+    "hug: Bunny snuggles against Chotu while hugging the repaired teddy. Bunny smiles with eyes closed and kitten blinks and leans cheek closer. Preserve exact poses, faces, outfit and toy. Warm cinematic window light.",
+    "heart-close: Extreme close-up of the repaired teddy's stitched sky-blue heart patch; bunny’s paw cradles it, the smiling kitten and rabbit subtly move behind. Slow gentle rack focus toward the happy pair, no text, no extra props."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 2,
+      "beat": "opening",
+      "reference": "art/shot-01.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu tilts his head gently toward the small cream bunny, whose eyes lower toward the torn teddy. Bunny hugs the damaged teddy close, one subtle sniff, ears lower. Slow gentle push-in. Preserve the exact kitten and bunny faces, wardrobe, fur and plush toy from the reference. Warm cinematic workshop lighting; no new objects or cuts.",
+      "foley": "Soft cloth rustle and tiny nonverbal sniff."
+    },
+    {
+      "start_seconds": 2,
+      "end_seconds": 4.7,
+      "beat": "tear-close-up",
+      "reference": "art/insert-01.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Close-up of the small cream bunny’s paws gently holding the tan teddy by its torn shoulder. Bunny blinks sadly, paw lightly brushes the loose fabric; keep stuffing and tear unchanged. Soft cinematic light, steady lens.",
+      "foley": "Cloth creak and quiet breathing."
+    },
+    {
+      "start_seconds": 4.7,
+      "end_seconds": 7.4,
+      "beat": "reassurance",
+      "reference": "art/insert-02.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu gives the bunny a gentle reassuring pat on the shoulder. Bunny looks up toward Chotu, eyes soften. Teddy stays held in bunny’s paws. Preserve natural paws, faces and clothing.",
+      "foley": "Soft pat, fabric rustle."
+    },
+    {
+      "start_seconds": 7.4,
+      "end_seconds": 10.1,
+      "beat": "inspect-bear",
+      "reference": "art/shot-02.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu gently turns the torn teddy toward himself, notices the loose seam, then looks toward the table. Bunny waits softly blurred behind. Deliberate subtle paw movements; preserve the single bear and exact faces.",
+      "foley": "Wooden table tap."
+    },
+    {
+      "start_seconds": 10.1,
+      "end_seconds": 12.8,
+      "beat": "find-patch",
+      "reference": "art/insert-03.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu looks into the open wooden drawer of fabric scraps and gently puts a paw on the small blue heart patch. His eyes brighten. Teddy's torn left arm stays visible beside him; no new objects.",
+      "foley": "Soft drawer scrape and cloth rustle."
+    },
+    {
+      "start_seconds": 12.8,
+      "end_seconds": 15.5,
+      "beat": "choose-patch",
+      "reference": "art/insert-04.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu carefully lifts the tiny blue heart fabric patch a little above the torn teddy and looks down with hopeful concentration. Keep the patch loose and the seam torn at this moment. Stable camera.",
+      "foley": "Soft cloth flutter."
+    },
+    {
+      "start_seconds": 15.5,
+      "end_seconds": 18.2,
+      "beat": "waiting-bunny",
+      "reference": "art/insert-05.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Bunny sits on the bench with paws clasped, briefly looks toward Chotu working in the blurred background, then blinks with a hopeful smile. Keep exact faces and room.",
+      "foley": "Soft wool rustle and quiet breath."
+    },
+    {
+      "start_seconds": 18.2,
+      "end_seconds": 20.9,
+      "beat": "blue-heart-repair",
+      "reference": "art/shot-03.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu softly smooths the already sewn blue heart patch on the repaired teddy arm with a furry paw, blinking proudly. Teddy stays still and unchanged, tactile stitches, tiny fur movement. No sewing tools; match cut from earlier torn bear.",
+      "foley": "Cloth swish, light wooden tap."
+    },
+    {
+      "start_seconds": 20.9,
+      "end_seconds": 23.6,
+      "beat": "surprise-return",
+      "reference": "art/shot-04.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu gently offers the repaired teddy to the happy bunny, whose eyes widen and smile grows. Bunny reaches toward it. Exact reference positions, stable heart patch, one teddy only, no extra limbs.",
+      "foley": "Gentle plush rustle, happy nonverbal squeak."
+    },
+    {
+      "start_seconds": 23.6,
+      "end_seconds": 26.3,
+      "beat": "handoff-detail",
+      "reference": "art/insert-06.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Close-up of both characters' furry paws gently holding the single repaired teddy. Bunny's paws draw him a little closer while Chotu loosens his hold. Blue heart remains unchanged, smile in background.",
+      "foley": "Quiet fabric movement."
+    },
+    {
+      "start_seconds": 26.3,
+      "end_seconds": 29.0,
+      "beat": "hug",
+      "reference": "art/shot-05.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Bunny snuggles against Chotu while hugging the repaired teddy. Bunny smiles with eyes closed and kitten blinks and leans cheek closer. Preserve exact poses, faces, outfit and toy. Warm cinematic window light.",
+      "foley": "Soft hug rustle, delighted nonverbal exhale."
+    },
+    {
+      "start_seconds": 29.0,
+      "end_seconds": 32.0,
+      "beat": "heart-close",
+      "reference": "art/insert-07.jpg",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Extreme close-up of the repaired teddy's stitched sky-blue heart patch; bunny’s paw cradles it, the smiling kitten and rabbit subtly move behind. Slow gentle rack focus toward the happy pair, no text, no extra props.",
+      "foley": "Soft cloth brush and quiet room tone."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. 0–2s: Chotu tilts his head gently toward the small cream bunny, whose eyes lower toward the torn teddy. Bunny hugs the damaged teddy close, one subtle sniff, ears lower. Slow gentle push-in. Preserve the exact kitten and bunny faces, wardrobe, fur and plush toy from the reference. Warm cinematic workshop lighting; no new objects or cuts. 2–4.7s: Close-up of the small cream bunny’s paws gently holding the tan teddy by its torn shoulder. Bunny blinks sadly, paw lightly brushes the loose fabric; keep stuffing and tear unchanged. Soft cinematic light, steady lens. 4.7–7.4s: Chotu gives the bunny a gentle reassuring pat on the shoulder. Bunny looks up toward Chotu, eyes soften. Teddy stays held in bunny’s paws. Preserve natural paws, faces and clothing. 7.4–10.1s: Chotu gently turns the torn teddy toward himself, notices the loose seam, then looks toward the table. Bunny waits softly blurred behind. Deliberate subtle paw movements; preserve the single bear and exact faces. 10.1–12.8s: Chotu looks into the open wooden drawer of fabric scraps and gently puts a paw on the small blue heart patch. His eyes brighten. Teddy's torn left arm stays visible beside him; no new objects. 12.8–15.5s: Chotu carefully lifts the tiny blue heart fabric patch a little above the torn teddy and looks down with hopeful concentration. Keep the patch loose and the seam torn at this moment. Stable camera. 15.5–18.2s: Bunny sits on the bench with paws clasped, briefly looks toward Chotu working in the blurred background, then blinks with a hopeful smile. Keep exact faces and room. 18.2–20.9s: Chotu softly smooths the already sewn blue heart patch on the repaired teddy arm with a furry paw, blinking proudly. Teddy stays still and unchanged, tactile stitches, tiny fur movement. No sewing tools; match cut from earlier torn bear. 20.9–23.6s: Chotu gently offers the repaired teddy to the happy bunny, whose eyes widen and smile grows. Bunny reaches toward it. Exact reference positions, stable heart patch, one teddy only, no extra limbs. 23.6–26.3s: Close-up of both characters' furry paws gently holding the single repaired teddy. Bunny's paws draw him a little closer while Chotu loosens his hold. Blue heart remains unchanged, smile in background. 26.3–29.0s: Bunny snuggles against Chotu while hugging the repaired teddy. Bunny smiles with eyes closed and kitten blinks and leans cheek closer. Preserve exact poses, faces, outfit and toy. Warm cinematic window light. 29.0–32.0s: Extreme close-up of the repaired teddy's stitched sky-blue heart patch; bunny’s paw cradles it, the smiling kitten and rabbit subtly move behind. Slow gentle rack focus toward the happy pair, no text, no extra props.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed.",
+    "Expanded at Sanket’s request to at least 30 seconds; target 32 seconds with 12 actual motion clips, not slow static pans."
+  ],
+  "description": "A broken teddy. One tiny act of kindness. Chotu brings a smile back to his little friend.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 1,
+    "reason": "An instantly readable broken object, a worried face, a tactile transformation and an emotional reveal. Only two characters and one central prop, so it is the strongest balance of hook and achievable quality.",
+    "validation": "Creative judgment only; not a prediction of views."
+  },
+  "minimum_duration_seconds": 30
+}

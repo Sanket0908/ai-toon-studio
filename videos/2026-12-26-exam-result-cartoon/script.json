@@ -1,0 +1,93 @@
+{
+  "id": "2026-12-26-exam-result-cartoon",
+  "title": "Sharma ji ka beta strikes again",
+  "titles": {
+    "en": "When Exam Results Come Out 😅",
+    "hi": "जब रिजल्ट आया... 😅"
+  },
+  "description": {
+    "en": "Beta got ten marks more than Sharma uncle’s son. There is just one small detail…",
+    "hi": "बेटे ने शर्मा जी के बेटे से दस नंबर ज़्यादा पाए। बस एक छोटी सी बात है…"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "source_episode": "2026-12-26-exam-result",
+  "thumbnail": {
+    "shot": 4,
+    "text": {
+      "en": "EXAM RESULTS ARE OUT!",
+      "hi": "रिजल्ट आ गया!"
+    }
+  },
+  "tags": [
+    "comedy",
+    "animation",
+    "examresult",
+    "Tooniverse"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "papa",
+      "narration": {
+        "hi": "बेटा, रिजल्ट आया? कितने नंबर आए?",
+        "en": "So, results are out? How did you do?"
+      },
+      "mood": "wonder",
+      "effect": "pop",
+      "delivery": "curious"
+    },
+    {
+      "n": 2,
+      "speaker": "beta",
+      "narration": {
+        "hi": "पापा, शर्मा जी के बेटे से पूरे दस नंबर ज़्यादा!",
+        "en": "Dad, ten marks more than Sharma uncle's son!"
+      },
+      "mood": "happy",
+      "effect": "magic",
+      "delivery": "excited"
+    },
+    {
+      "n": 3,
+      "speaker": "papa",
+      "narration": {
+        "hi": "वाह! शाबाश! कितने आए उसके?",
+        "en": "Wow! Proud of you! What did he get?"
+      },
+      "mood": "happy",
+      "effect": "happy",
+      "delivery": "happily"
+    },
+    {
+      "n": 4,
+      "speaker": "beta",
+      "narration": {
+        "hi": "वो बीमार था पापा... एग्ज़ाम ही नहीं दिया।",
+        "en": "He was sick, Dad... he skipped the exam."
+      },
+      "mood": "tense",
+      "effect": "pop",
+      "pauseAfter": 0.8,
+      "delivery": "nervously"
+    },
+    {
+      "n": 5,
+      "speaker": "papa",
+      "narration": {
+        "hi": "मेरी चप्पल कहाँ है?",
+        "en": "Where's my slipper?"
+      },
+      "mood": "tense",
+      "effect": "boing",
+      "delivery": "annoyed"
+    }
+  ],
+  "musicVolume": 0.4
+}

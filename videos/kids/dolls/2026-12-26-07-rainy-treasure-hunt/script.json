@@ -1,0 +1,132 @@
+{
+  "id": "kids/dolls/2026-12-26-07-rainy-treasure-hunt",
+  "title": "बारिश में छुपा खज़ाना! ☔",
+  "titles": {
+    "hi": "बारिश में छुपा खज़ाना! ☔"
+  },
+  "description": {
+    "hi": "बारिश में मीरा और तारा घर के अंदर तीन मज़ेदार सुराग ढूँढती हैं। आखिर में उन्हें क्या मिलता है?"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "खज़ाना कहाँ है?"
+    }
+  },
+  "tags": [
+    "गुड़िया",
+    "हिंदी कहानी",
+    "बच्चों का कार्टून",
+    "treasurehunt",
+    "Tooniverse"
+  ],
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.45,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "meera",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "बाहर बारिश! अरे, दरवाज़े के नीचे ये चिट्ठी कहाँ से आई?"
+      },
+      "pauseAfter": 0.9
+    },
+    {
+      "n": 2,
+      "speaker": "tara",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "इस पर छाता बना है! चलो, नीला छाता ढूँढते हैं।"
+      },
+      "pauseAfter": 1.1
+    },
+    {
+      "n": 3,
+      "speaker": "meera",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "मिल गया! इसके पीछे किताब का निशान है।"
+      },
+      "pauseAfter": 1
+    },
+    {
+      "n": 4,
+      "speaker": "tara",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "left",
+      "narration": {
+        "hi": "किताब खोली, तो तकिये की तस्वीर निकली।"
+      },
+      "pauseAfter": 1.1
+    },
+    {
+      "n": 5,
+      "speaker": "meera",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "shake",
+      "narration": {
+        "hi": "देखो! तकिये के नीचे चमकती चाबी है!"
+      },
+      "pauseAfter": 1
+    },
+    {
+      "n": 6,
+      "speaker": "tara",
+      "delivery": "playful",
+      "mood": "tense",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "hi": "एक, दो, तीन! चलो संदूक खोलें।"
+      },
+      "pauseAfter": 1.5
+    },
+    {
+      "n": 7,
+      "speaker": "meera",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "रंगीन कागज़ और तारे! अब अपनी बारिश वाली पार्टी बनाएँगे!"
+      },
+      "pauseAfter": 1.3
+    },
+    {
+      "n": 8,
+      "speaker": "tara",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "मिलकर खेलें, तो घर भी जादुई बन जाता है!"
+      },
+      "pauseAfter": 0.9
+    }
+  ]
+}

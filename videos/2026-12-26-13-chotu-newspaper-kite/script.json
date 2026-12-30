@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26-13-chotu-newspaper-kite",
+  "title": "His Newspaper Kite Was Different 🪁🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 18,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "A wrinkled newspaper kite lies on grass in front of Chotu; colorful kites soar in defocused background.",
+    "thumbnail_direction": "Newspaper kite on grass, bright kite flying far above."
+  },
+  "cast": "Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only.",
+  "prop_continuity": "Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite.",
+  "hook_text": "Could a paper kite fly?",
+  "optional_caption": {
+    "text": "Could a paper kite fly?",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "The crumpled kite: Chotu holds a wrinkled newspaper kite on a sunny hill. A bright kite floats high behind him. He looks from the sky to his handmade kite.",
+    "First attempt: A low gust lifts and gently sets the kite back onto the grass. Chotu’s ears dip; he notices its crooked red tail.",
+    "Small adjustment: Close-up: Chotu straightens the ribbon and holds the kite upright with a proud smile; rabbit friend stands beside him.",
+    "It flies: The handmade kite rises smoothly above the golden meadow. Camera follows it up, then tilts down to the friends looking up in delight.",
+    "A little sky parade: The red-tail kite drifts alongside the colorful kite. Match cut to Chotu’s glowing eyes reflecting the sky."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "beat": "The crumpled kite",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Shot action: Chotu holds a wrinkled newspaper kite on a sunny hill. A bright kite floats high behind him. He looks from the sky to his handmade kite.",
+      "foley": "Gentle wind, paper flutter."
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 7,
+      "beat": "First attempt",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Shot action: A low gust lifts and gently sets the kite back onto the grass. Chotu’s ears dip; he notices its crooked red tail.",
+      "foley": "Paper flutter, soft grass landing."
+    },
+    {
+      "start_seconds": 7,
+      "end_seconds": 10,
+      "beat": "Small adjustment",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Shot action: Close-up: Chotu straightens the ribbon and holds the kite upright with a proud smile; rabbit friend stands beside him.",
+      "foley": "Ribbon rustle."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "beat": "It flies",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Shot action: The handmade kite rises smoothly above the golden meadow. Camera follows it up, then tilts down to the friends looking up in delight.",
+      "foley": "Breeze swells, happy squeak."
+    },
+    {
+      "start_seconds": 15,
+      "end_seconds": 18,
+      "beat": "A little sky parade",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Shot action: The red-tail kite drifts alongside the colorful kite. Match cut to Chotu’s glowing eyes reflecting the sky.",
+      "foley": "Light wind and happy breath."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu; one small rabbit friend in a light blue sweater; distant blurred silhouettes only. Small newspaper-pattern kite with a red ribbon tail, field, a distant colorful kite. Sequence: 0–3s: Chotu holds a wrinkled newspaper kite on a sunny hill. A bright kite floats high behind him. He looks from the sky to his handmade kite. 3–7s: A low gust lifts and gently sets the kite back onto the grass. Chotu’s ears dip; he notices its crooked red tail. 7–10s: Close-up: Chotu straightens the ribbon and holds the kite upright with a proud smile; rabbit friend stands beside him. 10–15s: The handmade kite rises smoothly above the golden meadow. Camera follows it up, then tilts down to the friends looking up in delight. 15–18s: The red-tail kite drifts alongside the colorful kite. Match cut to Chotu’s glowing eyes reflecting the sky.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed."
+  ],
+  "description": "Chotu makes a kite from ordinary paper and proves that imagination can soar.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 3,
+    "reason": "An aspirational handmade object and a colorful outdoor payoff, with an uplifting message rather than another poverty humiliation story. Wind motion and string continuity require testing.",
+    "validation": "Creative judgment only; not a prediction of views."
+  }
+}

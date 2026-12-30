@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-26-chotu-and-the-dragon",
+  "status": "rendered",
+  "production": {
+    "images": "Codex image generation",
+    "video": "Hugging Face Wan 2.2; shot 4 uses a camera push-in with falling snow",
+    "audio": "ElevenLabs sound effects and musical cues"
+  },
+  "title": "Everyone Ran From the Dragon… Except This Kitten 🐉😭",
+  "audience": "all_ages_visual",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": ["en", "hi"],
+  "art": { "reference": "assets/characters/kitten/ref.jpg" },
+  "hook_text": { "en": "Everyone ran from this dragon 😱", "hi": "इस ड्रैगन से सब डरकर भागे 😱" },
+  "logline": "A tiny kitten risks approaching a terrifying dragon and discovers it is desperately trying to save its freezing baby.",
+  "characters": [
+    "Chotu: small orange tabby kitten in a torn blue shirt, carrying a small glowing lantern",
+    "Dragon: enormous dark-blue dragon with amber eyes and frost-covered wings",
+    "Baby dragon: tiny golden baby dragon"
+  ],
+  "runtime_seconds": 44,
+  "shots": [
+    {
+      "n": 1, "time": "0:00–0:04", "beat": "HOOK",
+      "visual": "A colossal dark-blue dragon crashes down into a snowy village square at night. Lightning flashes behind its spread wings. Animals scream and run toward the camera. Chotu falls into the snow, clutching his glowing lantern.",
+      "camera": "Low angle, shaking camera, dragon towers over Chotu",
+      "caption": { "en": "Everyone ran from this dragon 😱", "hi": "इस ड्रैगन से सब डरकर भागे 😱" },
+      "sound": "Thunder, heavy landing, dragon roar, panicked footsteps"
+    },
+    {
+      "n": 2, "time": "0:04–0:09", "beat": "MYSTERY",
+      "visual": "Chotu hides behind a stone fountain. Instead of chasing anyone, the dragon stumbles and curls up. One wing is covered in ice. It opens its claws slightly, revealing a small golden egg whose light is flickering.",
+      "camera": "Slow push-in from behind Chotu toward the dragon",
+      "caption": { "en": "", "hi": "" },
+      "sound": "Music drops to a low heartbeat and wind"
+    },
+    {
+      "n": 3, "time": "0:09–0:15", "beat": "EMOTION",
+      "visual": "The dragon tries to breathe fire onto the egg, but only a weak puff of cold smoke comes out. Frost spreads across the egg. The dragon lets out a soft whimper, and a tear falls into the snow.",
+      "camera": "Close-up of the egg, then tilt up to the dragon's eye",
+      "caption": { "en": "His baby was freezing…", "hi": "उसका बच्चा ठंड से जम रहा था…" },
+      "sound": "Soft sad piano"
+    },
+    {
+      "n": 4, "time": "0:15–0:20", "beat": "CHOICE",
+      "visual": "Chotu looks at his lantern, his only light for the dark road home. He looks down that road, then back at the fading egg. He takes a deep breath and steps out into the open snow.",
+      "camera": "Medium shot, then tracking behind Chotu",
+      "caption": { "en": "", "hi": "" },
+      "sound": "Snow crunching, rising strings"
+    },
+    {
+      "n": 5, "time": "0:20–0:26", "beat": "SUSPENSE",
+      "visual": "The dragon hears him and swings its huge head around, baring its teeth inches from Chotu's face. Chotu freezes and trembles. Slowly, he raises one paw and sets his lantern beside the egg.",
+      "camera": "Tight close-up on Chotu, wide shot showing the size difference",
+      "caption": { "en": "", "hi": "" },
+      "sound": "Growl, then complete silence"
+    },
+    {
+      "n": 6, "time": "0:26–0:31", "beat": "LOW POINT",
+      "visual": "A violent gust blows open the lantern door. The flame shrinks to a tiny ember. The egg's golden light fades almost completely. Chotu and the dragon look at each other in panic.",
+      "camera": "Quick close-ups between lantern, egg, and faces",
+      "caption": { "en": "No… not now!", "hi": "नहीं… अभी नहीं!" },
+      "sound": "Loud wind, fast heartbeat"
+    },
+    {
+      "n": 7, "time": "0:31–0:37", "beat": "TURN",
+      "visual": "Chotu cups his paws around the ember and blows gently. The dragon understands and curls its huge wings around Chotu and the egg, blocking the wind. The flame flares back to life. Warm golden light spreads over the egg, and the egg begins to crack.",
+      "camera": "Inside the wings, darkness turning into warm golden glow",
+      "caption": { "en": "", "hi": "" },
+      "sound": "Gentle breaths, crackling fire, hopeful music"
+    },
+    {
+      "n": 8, "time": "0:37–0:44", "beat": "PAYOFF",
+      "visual": "At sunrise, a tiny golden baby dragon bursts out and hugs Chotu's face. The big dragon nuzzles them both as the village animals peek out in amazement. The baby dragon then sneezes a tiny flame, and all three laugh. Chotu lifts the baby onto his shoulders.",
+      "camera": "Warm close-up pulling back to a wide shot of the same village square",
+      "caption": { "en": "The smallest one was the bravest ❤️", "hi": "सबसे छोटा, सबसे बहादुर ❤️" },
+      "sound": "Egg crack, happy chirps, joyful music"
+    }
+  ]
+}

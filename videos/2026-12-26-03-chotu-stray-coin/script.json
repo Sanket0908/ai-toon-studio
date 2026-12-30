@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-26-03-chotu-stray-coin",
+  "audience": "all_ages_visual",
+  "format": "ai_video_micro",
+  "series": "kitten-chotu",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg"
+  },
+  "slug": "chotu-stray-coin",
+  "hero": "Chotu the kitten",
+  "uses_reference": true,
+  "title": "Starving Kitten Had Only One Coin 😭🥐 #shorts",
+  "hook_text": "His only coin... 🥺🪙",
+  "video_prompt": "Pixar style 3D animation, vertical 9:16 framing. In the first 5 seconds, outside a glowing warm bakery on a freezing evening, the orange tabby kitten from <IMAGE_0> presses his paws against his hollow, starved belly while clutching a single scratched copper coin, gazing tearfully through the window at golden butter croissants. In the middle 5 seconds, he spots a shivering street violinist playing with empty velvet violin case; Chotu looks at his coin, looks at the musician's freezing fingers, and gently drops his only coin into the case with a visible chime. In the final 5 seconds, the musician pauses, smiles tenderly down at Chotu, and pulls out a steaming warm croissant from his satchel, breaking off a big buttery half to hand directly into Chotu's paw as the kitten purrs with tears of joy. Warm golden rim lighting against cold blue city air, deeply emotional climax.",
+  "description": "Chotu was hungry, but someone else needed help even more.\nA beautiful reminder that true generosity comes from the heart.\n#chotu #kindness #kitten #wholesome #emotional",
+  "tags": [
+    "chotu",
+    "cat animation",
+    "pixar style",
+    "wholesome",
+    "giving back",
+    "emotional story",
+    "kitten rescue",
+    "3d shorts",
+    "shorts"
+  ],
+  "self_score": {
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  },
+  "review": {
+    "slug": "chotu-stray-coin",
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  }
+}

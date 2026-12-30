@@ -1,0 +1,174 @@
+{
+  "title": "The Missing Crown in the Dollhouse",
+  "titles": {
+    "en": "Who Took the Princess Crown? 👑",
+    "hi": "गुड़िया का ताज कौन ले गया? 👑"
+  },
+  "description": {
+    "en": "Mira and Anaya search their dollhouse for a missing crown before the royal tea party.",
+    "hi": "चाय की पार्टी से पहले मीरा और अनाया गुड़िया के घर में खोया हुआ ताज ढूँढती हैं।"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "en": "WHERE IS THE CROWN?",
+      "hi": "ताज कहाँ है?"
+    }
+  },
+  "tags": [
+    "dolls",
+    "dollhouse",
+    "kids",
+    "cartoon",
+    "animation",
+    "Tooniverse"
+  ],
+  "characterVoices": {
+    "bunny": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "meera": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "tara": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+        "name": "Laura",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+        "name": "Laura",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  },
+  "id": "2026-12-26-dollhouse-missing-crown",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "meera",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "en": "My crown is gone! And the royal tea party starts now!",
+        "hi": "मेरा ताज गायब है! और चाय की पार्टी अभी शुरू होने वाली है!"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 2,
+      "speaker": "tara",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "en": "Look! Sparkly footprints! Should we follow them?",
+        "hi": "देखो! चमकते हुए पैरों के निशान! चलें इनके पीछे?"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 3,
+      "speaker": "meera",
+      "delivery": "curious",
+      "mood": "tense",
+      "effect": "",
+      "camera": "right",
+      "narration": {
+        "en": "They go behind the curtain! Something is wiggling there!",
+        "hi": "निशान पर्दे के पीछे जाते हैं! वहाँ कुछ हिल रहा है!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 4,
+      "speaker": "tara",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "narration": {
+        "en": "Let us open it together! One, two, three!",
+        "hi": "चलो साथ में खोलते हैं! एक, दो, तीन!"
+      },
+      "pauseAfter": 0.6
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "en": "Meow! The kitty is wearing your crown!",
+        "hi": "म्याऊँ! बिल्ली ने तुम्हारा ताज पहन लिया!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 6,
+      "speaker": "meera",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "en": "Keep it, little kitty! Today, you are the queen of the tea party!",
+        "hi": "तुम ही रखो, छोटी बिल्ली! आज तुम चाय की पार्टी की रानी हो!"
+      },
+      "pauseAfter": 0.3
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-26-01-chotu-broken-umbrella",
+  "audience": "all_ages_visual",
+  "format": "ai_video_micro",
+  "series": "kitten-chotu",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg"
+  },
+  "slug": "chotu-broken-umbrella",
+  "hero": "Chotu the kitten",
+  "uses_reference": true,
+  "title": "Poor Kitten Did Something Unbelievable 🥺❤️ #shorts",
+  "hook_text": "He had nothing left 😭🌧️",
+  "video_prompt": "Pixar style 3D animation, vertical 9:16 framing. In the first 5 seconds, under torrential rain on a dark cobblestone sidewalk, the orange tabby kitten from <IMAGE_0> shivers violently under a tiny torn green leaf, tears welling in his huge glassy eyes as water drips from his nose. In the middle 5 seconds, he spots an even smaller drenched ladybug struggling on a puddle's edge; with trembling paws, Chotu gently places his only leaf over the bug, exposing himself entirely to the freezing downpour. In the final 5 seconds, a massive golden paw appears and a warm shadow covers him; camera pans up to reveal a giant smiling Golden Retriever holding a wide yellow umbrella over Chotu, wrapping him in a cozy dry towel. Cinematic warm volumetric lighting cuts through cold blue rain, touching and triumphant mood.",
+  "description": "No matter how little you have, you can always share kindness.\nChotu shows that real heroes have the biggest hearts.\n#chotu #kitten #wholesome #animation #catlovers",
+  "tags": [
+    "pixar",
+    "animation",
+    "kitten",
+    "chotu",
+    "wholesome",
+    "cute cat",
+    "emotional",
+    "3d animation",
+    "rescue",
+    "shorts"
+  ],
+  "self_score": {
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  },
+  "review": {
+    "slug": "chotu-broken-umbrella",
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  }
+}

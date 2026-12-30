@@ -1,0 +1,169 @@
+{
+  "id": "2026-12-26-runaway-birthday-cake",
+  "title": "The Runaway Birthday Cake",
+  "titles": {
+    "en": "Who Stole Chotu's Birthday Cake? 🎂",
+    "hi": "छोटू का जन्मदिन का केक कौन ले गया? 🎂"
+  },
+  "description": {
+    "en": "Chotu's birthday cake runs away! Help Chotu and Bunny follow the frosting footprints to find out who took it.",
+    "hi": "छोटू का जन्मदिन का केक भाग गया! छोटू और खरगोश के साथ क्रीम के निशानों का पीछा करो और पता करो कि केक किसने लिया।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "en": "THE RUNAWAY CAKE!",
+      "hi": "केक भाग गया!"
+    }
+  },
+  "tags": [
+    "funnycat",
+    "kids",
+    "cartoon",
+    "birthday",
+    "animation",
+    "Tooniverse"
+  ],
+  "characterVoices": {
+    "bunny": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "beta": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "cgSgspJ2msm6clMCkdW9",
+        "name": "Jessica",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "chotu",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "punch",
+      "narration": {
+        "hi": "बचाओ! मेरा जन्मदिन का केक भाग रहा है!",
+        "en": "Help! My birthday cake is running away!"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 2,
+      "speaker": "bunny",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "hi": "क्रीम के निशान! चलो, इनके पीछे चलते हैं!",
+        "en": "Frosting footprints! Come on, let's follow them!"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 3,
+      "speaker": "chotu",
+      "delivery": "curious",
+      "mood": "tense",
+      "effect": "",
+      "camera": "right",
+      "narration": {
+        "hi": "शश... वो कंबल हिल रहा है। नीचे कौन छिपा होगा?",
+        "en": "Shh... that blanket is wiggling. Who could be hiding there?"
+      },
+      "pauseAfter": 0.25
+    },
+    {
+      "n": 4,
+      "speaker": "bunny",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "narration": {
+        "hi": "मेरे साथ गिनो! एक... दो... तीन!",
+        "en": "Count with me! One... two... three!"
+      },
+      "pauseAfter": 0.8
+    },
+    {
+      "n": 5,
+      "speaker": "beta",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "hi": "सरप्राइज़! मैं तुम्हारा केक पार्टी में ले आया!",
+        "en": "Surprise! I brought your cake to your party!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "delivery": "amused",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "shake",
+      "narration": {
+        "hi": "तभी पपी को छींक आई... और सबकी नाक पर क्रीम लग गई!",
+        "en": "Then Puppy sneezed... and everyone got a frosting nose!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "ये सबसे बढ़िया जन्मदिन है! अब केक खाते हैं!",
+        "en": "Best birthday ever! Now, let's eat the cake!"
+      },
+      "pauseAfter": 0.3
+    }
+  ]
+}

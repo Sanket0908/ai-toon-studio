@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-26-chotu-and-the-dragon",
+  "version": 2,
+  "status": "draft_awaiting_approval",
+  "title": "He Had No Home… Then a Dragon Found Him 🐉❤️",
+  "logline": "A lonely kitten with no home saves a dragon's freezing egg, and the dragon gives him the family he never had.",
+  "runtime_seconds": 60,
+  "continuity": "Each shot starts from the final frame or exact positions of the previous shot. Keep Chotu's red scarf, brass lantern and the golden egg consistent. Use one continuous musical score and gentle transitions.",
+  "shots": [
+    {
+      "n": 1,
+      "time": "0:00–0:05",
+      "visual": "A terrifying dragon crashes into a snowy village square during a storm. Villagers slam their doors. Chotu, a tiny kitten wearing a worn red scarf, is alone in the square and ducks behind the fountain, holding his lantern.",
+      "narration": {
+        "en": "Everyone ran home that night. But Chotu had no home to go to.",
+        "hi": "उस रात सब अपने घर भाग गए। पर छोटू का कोई घर नहीं था।"
+      }
+    },
+    {
+      "n": 2,
+      "time": "0:05–0:10",
+      "visual": "Chotu hears a soft whimper. He peeks out and sees the same dragon stumble and curl around a glowing golden egg.",
+      "narration": {
+        "en": "Then he heard something. The dragon was crying.",
+        "hi": "तभी उसने कुछ सुना। वो ड्रैगन रो रहा था।"
+      }
+    },
+    {
+      "n": 3,
+      "time": "0:10–0:16",
+      "visual": "Close-up: the dragon breathes on the egg, but only cold smoke comes out. Frost spreads over the egg. The dragon touches it gently with its nose.",
+      "narration": {
+        "en": "His baby was freezing, and he had no fire left.",
+        "hi": "उसका बच्चा ठंड से जम रहा था, और उसके पास आग खत्म हो चुकी थी।"
+      }
+    },
+    {
+      "n": 4,
+      "time": "0:16–0:21",
+      "visual": "Chotu shivers and holds his lantern close. He looks at the fading egg, takes a breath, and walks out from behind the fountain toward the dragon.",
+      "narration": {
+        "en": "That lantern was all Chotu had.",
+        "hi": "वो लालटेन ही छोटू के पास सब कुछ थी।"
+      }
+    },
+    {
+      "n": 5,
+      "time": "0:21–0:27",
+      "visual": "The dragon hears footsteps and shields the egg, baring its teeth. Chotu stops and slowly raises the lantern. The dragon notices Chotu shivering too, and its expression softens. Chotu places the lantern beside the egg.",
+      "narration": {
+        "en": "But he gave it away anyway.",
+        "hi": "फिर भी उसने वो दे दी।"
+      }
+    },
+    {
+      "n": 6,
+      "time": "0:27–0:32",
+      "visual": "A violent gust knocks the lantern over and puts out the flame. The egg's light disappears. Chotu and the dragon freeze. Complete silence.",
+      "narration": {
+        "en": "And then… the light went out.",
+        "hi": "और तभी… रोशनी बुझ गई।"
+      }
+    },
+    {
+      "n": 7,
+      "time": "0:32–0:38",
+      "visual": "Chotu takes off his red scarf, wraps it around the egg and hugs it. The dragon watches, then wraps its wings around both of them, protecting them from the storm.",
+      "narration": {
+        "en": "Chotu refused to give up. And for the first time, neither of them was alone.",
+        "hi": "छोटू ने हार नहीं मानी। और पहली बार, उन दोनों में से कोई अकेला नहीं था।"
+      }
+    },
+    {
+      "n": 8,
+      "time": "0:38–0:44",
+      "visual": "Inside the wings, darkness. A small crack sounds. Golden light shines through the wings. The egg opens and a tiny golden baby dragon hugs Chotu. The baby sneezes a little flame, relighting the lantern.",
+      "narration": {
+        "en": "Their warmth brought the little one back.",
+        "hi": "उनकी गर्माहट से नन्हा बच्चा वापस आ गया।"
+      }
+    },
+    {
+      "n": 9,
+      "time": "0:44–0:49",
+      "visual": "Morning. The storm has stopped. Chotu picks up his lantern and quietly starts walking away. The baby dragon runs after him and gently tugs his tail.",
+      "narration": {
+        "en": "In the morning, Chotu turned to leave…",
+        "hi": "सुबह होते ही छोटू जाने लगा…"
+      }
+    },
+    {
+      "n": 10,
+      "time": "0:49–0:54",
+      "visual": "Chotu turns around. The big dragon lowers its wing like a ramp. The baby dragon climbs onto its father's back and waves for Chotu to join. Chotu's eyes fill with happy tears, and he climbs up.",
+      "narration": {
+        "en": "…but his new family wasn't going anywhere without him.",
+        "hi": "…पर उसका नया परिवार उसके बिना कहीं नहीं जाने वाला था।"
+      }
+    },
+    {
+      "n": 11,
+      "time": "0:54–1:00",
+      "visual": "A warm, cozy cave at sunset. Chotu and the baby dragon sleep together under the big dragon's wing. Chotu's lantern glows beside them. The camera slowly pulls back through the cave entrance to reveal the peaceful snowy mountains.",
+      "narration": {
+        "en": "The little kitten who saved a dragon had finally found a home.",
+        "hi": "जिस नन्ही बिल्ली ने ड्रैगन को बचाया, उसे आख़िरकार अपना घर मिल गया।"
+      }
+    }
+  ]
+}

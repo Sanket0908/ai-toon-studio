@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-26-last-train-home",
+  "title": "The Last Train Home",
+  "titles": {
+    "en": "His Dad Called Him Back After 10 Years",
+    "hi": "दस साल बाद पापा ने बुलाया..."
+  },
+  "description": {
+    "en": "After ten years apart, Arjun meets his father at the station where they last spoke. A fictional story.\n\nDemo product placement: Lumo is a fictional brand. This episode is not sponsored.",
+    "hi": "दस साल बाद अर्जुन अपने पापा से उसी स्टेशन पर मिलता है, जहाँ दोनों आख़िरी बार मिले थे। एक काल्पनिक कहानी।\n\nडेमो प्रोडक्ट प्लेसमेंट: लूमो एक काल्पनिक ब्रांड है। यह एपिसोड प्रायोजित नहीं है।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "voiceProfile": "natural",
+  "musicVolume": 0.45,
+  "audience": "teens and adults; primary audience 18-40",
+  "thumbnail": {
+    "shot": 5,
+    "text": {
+      "en": "10 YEARS APART",
+      "hi": "दस साल बाद..."
+    }
+  },
+  "tags": [
+    "emotionalstory",
+    "animation",
+    "family",
+    "shorts",
+    "Tooniverse"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "serious",
+      "mood": "tense",
+      "effect": "",
+      "narration": {
+        "hi": "आधी रात को अर्जुन उसी स्टेशन पर लौटा, जहाँ उसके पापा उसे छोड़कर चले गए थे।",
+        "en": "At midnight, Arjun returned to the station where his father had walked away from him."
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "arjun",
+      "delivery": "annoyed",
+      "mood": "tense",
+      "effect": "",
+      "narration": {
+        "hi": "दस साल हो गए पापा। आज यहाँ क्यों बुलाया?",
+        "en": "Ten years, Dad. Why did you call me here tonight?"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "papa",
+      "delivery": "hesitant",
+      "mood": "wonder",
+      "effect": "",
+      "narration": {
+        "hi": "मुझे नहीं पता था तुम आओगे। तुम्हारी पसंदीदा चाय लाया हूँ।",
+        "en": "I wasn't sure you'd come. I brought your favorite tea."
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "arjun",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "",
+      "narration": {
+        "hi": "आपके पास अभी भी वो पुराना लूमो फ़्लास्क है?",
+        "en": "You still have that old Lumo flask?"
+      },
+      "pauseAfter": 0.55
+    },
+    {
+      "n": 5,
+      "speaker": "papa",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "narration": {
+        "hi": "जिस दिन मैं गया था, मेरी नौकरी चली गई थी। शर्म के मारे तुम्हें मुँह नहीं दिखा पाया।",
+        "en": "The day I left, I'd lost my job. I was too ashamed to face you."
+      },
+      "pauseAfter": 0.55
+    },
+    {
+      "n": 6,
+      "speaker": "arjun",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "narration": {
+        "hi": "पिछले हफ़्ते मेरी भी नौकरी चली गई... शर्म के मारे आपको फ़ोन नहीं कर पाया।",
+        "en": "I lost my job last week... I was too ashamed to call you."
+      },
+      "pauseAfter": 0.55
+    },
+    {
+      "n": 7,
+      "speaker": "papa",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "",
+      "narration": {
+        "hi": "तो चलो घर चलें। अब सब मिलकर संभाल लेंगे।",
+        "en": "Then let's go home. We'll figure it out together."
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "",
+      "narration": {
+        "hi": "उस रात आख़िरी ट्रेन छूट गई, और दोनों बची हुई चाय बाँटते हुए साथ घर लौटे।",
+        "en": "They missed the last train that night, and walked home together, sharing the last of the tea."
+      }
+    }
+  ]
+}

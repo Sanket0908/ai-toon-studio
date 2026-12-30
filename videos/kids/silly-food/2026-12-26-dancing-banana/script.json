@@ -1,0 +1,113 @@
+{
+  "title": "The Banana That Wouldn't Stop Dancing",
+  "titles": {
+    "en": "The Banana Started a Fruit Dance Party 🍌",
+    "hi": "केले ने शुरू की फलों की डांस पार्टी 🍌"
+  },
+  "description": {
+    "en": "A sleepy strawberry just wants a nap, but the banana has other plans.",
+    "hi": "सोती हुई स्ट्रॉबेरी आराम करना चाहती है, लेकिन केले को नाचना है।"
+  },
+  "thumbnail": {
+    "shot": 4,
+    "text": {
+      "en": "FRUIT DANCE PARTY!",
+      "hi": "फलों की डांस पार्टी!"
+    }
+  },
+  "tags": [
+    "funnyfood",
+    "kids",
+    "cartoon",
+    "dance",
+    "Tooniverse"
+  ],
+  "id": "2026-12-26-dancing-banana",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "pop",
+      "narration": {
+        "en": "Little Strawberry wanted a nap. But Banana started dancing!",
+        "hi": "छोटी स्ट्रॉबेरी सोना चाहती थी। लेकिन केला नाचने लगा!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "bunny",
+      "delivery": "sleepy",
+      "mood": "wonder",
+      "effect": "",
+      "narration": {
+        "en": "Banana, please be quiet. I'm trying to sleep.",
+        "hi": "केले भाई, थोड़ा धीरे नाचो ना। मुझे बहुत नींद आ रही है।"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "boing",
+      "narration": {
+        "en": "I can't stop! My banana feet are dancing!",
+        "hi": "मैं रुक ही नहीं पा रहा! मेरे पैर अपने आप नाच रहे हैं!"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "magic",
+      "narration": {
+        "en": "Then Apple joined in. Then Orange joined in. Then everyone started dancing!",
+        "hi": "फिर सेब भी नाचने लगा। फिर संतरा भी। फिर सब नाचने लगे!"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "narration": {
+        "en": "Okay, okay! I'll sleep... after one more dance!",
+        "hi": "अच्छा, अच्छा! मैं सो जाऊँगी... बस एक और डांस के बाद!"
+      }
+    }
+  ],
+  "characterVoices": {
+    "bunny": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  }
+}

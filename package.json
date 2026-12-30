@@ -1,0 +1,29 @@
+{
+  "name": "ai-toon-studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "trends": ".venv/bin/python engines/trends/scan.py",
+    "studio": "remotion studio src/index.ts",
+    "voice": ".venv-tts/bin/python engines/voice/make_voice.py",
+    "render": "node engines/video/render.mjs",
+    "assemble": ".venv/bin/python engines/video/assemble.py",
+    "cartoon": "node engines/canvas/build.cjs",
+    "cartoon:new": ".venv-tts/bin/python engines/canvas/create.py",
+    "blender": "python3 engines/blender/render.py",
+    "ai-video": "python3 engines/ai_video/generate.py"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@remotion/bundler": "4.0.290",
+    "@remotion/cli": "4.0.290",
+    "@remotion/renderer": "4.0.290",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.7.3"
+  }
+}

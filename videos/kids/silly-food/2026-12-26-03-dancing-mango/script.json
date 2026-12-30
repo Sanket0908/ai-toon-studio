@@ -1,0 +1,115 @@
+{
+  "title": "आम ने केले के छिलके पर क्या किया? 🥭",
+  "titles": {
+    "hi": "आम ने केले के छिलके पर क्या किया? 🥭"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "नाचता आम!"
+    }
+  },
+  "description": {
+    "hi": "नाचता हुआ आम एक केले के छिलके से फिसलता है। अपने दोस्त की मदद से वह सफाई करना सीखता है।"
+  },
+  "tags": [
+    "hindi",
+    "kids",
+    "cartoon",
+    "mango",
+    "cleanliness",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "id": "kids/silly-food/2026-12-26-03-dancing-mango",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.6,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "धम! अरे! नाचते आम का पैर फिसल गया!"
+      },
+      "mood": "tense",
+      "camera": "punch",
+      "effect": "boing",
+      "pauseAfter": 1.572
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "narration": {
+        "hi": "देखो, रास्ते में केले का छिलका पड़ा है।"
+      },
+      "mood": "wonder",
+      "camera": "left",
+      "effect": "pop",
+      "pauseAfter": 1.072
+    },
+    {
+      "n": 3,
+      "speaker": "bunny",
+      "narration": {
+        "hi": "आम भाई, ठीक हो? पहले उठो, फिर नाचना।"
+      },
+      "mood": "happy",
+      "camera": "right",
+      "effect": "magic",
+      "pauseAfter": 1.372
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "मैं ठीक हूँ। ये छिलका यहाँ किसने छोड़ा?"
+      },
+      "mood": "wonder",
+      "camera": "punch",
+      "effect": "pop",
+      "pauseAfter": 1.272
+    },
+    {
+      "n": 5,
+      "speaker": "bunny",
+      "narration": {
+        "hi": "चलो, इसे कूड़ेदान में डालते हैं।"
+      },
+      "mood": "happy",
+      "camera": "wide",
+      "effect": "",
+      "pauseAfter": 1.672
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "narration": {
+        "hi": "एक, दो, तीन! रास्ता फिर से साफ हो गया।"
+      },
+      "mood": "happy",
+      "camera": "left",
+      "effect": "magic",
+      "pauseAfter": 1.772
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "अब सुरक्षित डांस पार्टी! सफाई में भी कितना मज़ा है!"
+      },
+      "mood": "happy",
+      "camera": "wide",
+      "effect": "happy",
+      "pauseAfter": 1.0
+    }
+  ]
+}

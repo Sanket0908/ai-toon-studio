@@ -1,0 +1,414 @@
+{
+  "id": "kids/long-form/2026-12-26-village-festival-mystery",
+  "title": "The Little Tractor and the Missing Festival Colors",
+  "titles": {
+    "hi": "छोटे ट्रैक्टर ने गायब रंग कैसे ढूँढे? 🚜🌈 | मज़ेदार हिंदी कहानी"
+  },
+  "description": {
+    "hi": "रंग उत्सव की चार पताकाएँ गायब हैं! छोटा ट्रैक्टर, लाल गाड़ी और ट्रक गाँव के बाज़ार, खेत, तालाब और बगीचे में रंग खोजते हैं। रंग, धैर्य, दोस्ती और सहयोग सीखने वाली मौलिक हिंदी बाल कहानी।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "nativeLandscape": true,
+  "aspect": "16:9",
+  "languages": [
+    "hi"
+  ],
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.52,
+  "status": "rendered",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "चार रंग गायब!"
+    }
+  },
+  "tags": [
+    "HindiCartoon",
+    "KidsStory",
+    "Tractor",
+    "LearnColors",
+    "HindiKahani",
+    "Tooniverse"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "alarm",
+      "camera": "punch",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "यह क्या! गाँव के रंग उत्सव की सबसे बड़ी इंद्रधनुषी पताका से सारे रंग गायब हो गए!"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "hook"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "right",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "लाल, पीला, नीला और हरा! हमारे चारों कपड़े के झंडे कहाँ चले गए?"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "empty"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "papa",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "wide",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "सुबह तेज़ हवा आई थी। देखो, खंभे में लाल फीते का एक टुकड़ा फँसा है।"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "clue"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "चलो दोस्तों! पहले लाल रंग का सुराग ढूँढते हैं। उत्सव शुरू होने से पहले सब लौटाएँगे।"
+      },
+      "visual": {
+        "area": "lane",
+        "beat": "depart"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "arjun",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "मुझे लाल रंग दिख रहा है! क्या यह हमारा झंडा है? अरे, यह तो लाल टमाटर है!"
+      },
+      "visual": {
+        "area": "market",
+        "beat": "wrong"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "right",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "फिर छोटी गाड़ी ने दुकान के ऊपर लाल कपड़ा लहराते देखा। दुकानदार ने उसे उतार दिया।"
+      },
+      "visual": {
+        "area": "market",
+        "beat": "redClue"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "एक रंग मिल गया! लाल! अब हम पीले रंग का झंडा ढूँढने चलेंगे।"
+      },
+      "visual": {
+        "area": "market",
+        "beat": "red"
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "खेतों के बीच हवा चल रही थी। सूरजमुखी मुस्कुरा रहे थे और तितलियाँ नाच रही थीं।"
+      },
+      "visual": {
+        "area": "field",
+        "beat": "travel"
+      }
+    },
+    {
+      "n": 9,
+      "speaker": "papa",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "wide",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "इतने सारे पीले फूल हैं। लेकिन झंडा कपड़े का है। हमें ठीक से देखना होगा।"
+      },
+      "visual": {
+        "area": "field",
+        "beat": "yellowPuzzle"
+      }
+    },
+    {
+      "n": 10,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "वह रहा! पीला झंडा बाड़ में अटक गया था। हम ध्यान से उसे खोलते हैं।"
+      },
+      "visual": {
+        "area": "field",
+        "beat": "yellow"
+      }
+    },
+    {
+      "n": 11,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "तीसरा सुराग पुल के पास मिला। नीले कपड़े का धागा लकड़ी की रेलिंग पर अटका था।"
+      },
+      "visual": {
+        "area": "bridge",
+        "beat": "bridge"
+      }
+    },
+    {
+      "n": 12,
+      "speaker": "arjun",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "नीला रंग तालाब में दिख रहा है। लेकिन यह पानी है, कपड़ा नहीं। हम किनारे पर रहेंगे।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "blueFalse"
+      }
+    },
+    {
+      "n": 13,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "right",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "तालाब के पास छोटी नाव के खूंटे पर नीला झंडा हवा में लहरा रहा था। मछुआरे ने लौटा दिया।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "blue"
+      }
+    },
+    {
+      "n": 14,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "लाल, पीला, नीला! तीन मिल गए। बस हरा झंडा बाकी है। हम उसे ज़रूर ढूँढेंगे।"
+      },
+      "visual": {
+        "area": "pond",
+        "beat": "count3"
+      }
+    },
+    {
+      "n": 15,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "दोस्त हरे बगीचे में पहुँचे। वहाँ पत्ते, घास और पेड़, सब जगह हरा रंग था।"
+      },
+      "visual": {
+        "area": "orchard",
+        "beat": "orchard"
+      }
+    },
+    {
+      "n": 16,
+      "speaker": "papa",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "punch",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "हरे झंडे को इन हरे पत्तों में ढूँढना कितना मुश्किल है! कहाँ छिपा होगा?"
+      },
+      "visual": {
+        "area": "orchard",
+        "beat": "greenPuzzle"
+      }
+    },
+    {
+      "n": 17,
+      "speaker": "arjun",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "right",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "देखो, उस पेड़ के नीचे नीली डोरी है। हमारी पताका के सभी झंडों में ऐसी डोरी थी।"
+      },
+      "visual": {
+        "area": "orchard",
+        "beat": "greenClue"
+      }
+    },
+    {
+      "n": 18,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "alarm",
+      "camera": "shake",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "तभी हवा फिर तेज़ हो गई। हरा झंडा झाड़ी से निकला और पुराने पवनचक्की की ओर उड़ चला!"
+      },
+      "visual": {
+        "area": "mill",
+        "beat": "wind"
+      }
+    },
+    {
+      "n": 19,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "रुको छोटे झंडे! हम तुम्हें पकड़ने आ रहे हैं। गाड़ी, तुम आगे से देखो!"
+      },
+      "visual": {
+        "area": "mill",
+        "beat": "chase"
+      }
+    },
+    {
+      "n": 20,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "हरा झंडा पहाड़ी की नरम घास पर उतर गया। तीनों दोस्तों ने पास जाकर उसे संभाला।"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "spot"
+      }
+    },
+    {
+      "n": 21,
+      "speaker": "arjun",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "मिल गया! अब चारों रंग हमारे पास हैं। लाल, पीला, नीला और हरा!"
+      },
+      "visual": {
+        "area": "hill",
+        "beat": "green"
+      }
+    },
+    {
+      "n": 22,
+      "speaker": "papa",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "left",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "चलो गाँव वापस चलें। हम लालटेन और रंगीन झंडों को फिर साथ में सजाएँगे।"
+      },
+      "visual": {
+        "area": "lane",
+        "beat": "return"
+      }
+    },
+    {
+      "n": 23,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "सबने मिलकर चारों झंडों को दोबारा मज़बूत डोरी से बाँधा। रंगों की पताका फिर तैयार हो गई।"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "assemble"
+      }
+    },
+    {
+      "n": 24,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.9,
+      "narration": {
+        "hi": "देखो! हमारा रंग उत्सव कितना सुंदर हो गया! हर दोस्त ने कुछ खास मदद की।"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "finale"
+      }
+    },
+    {
+      "n": 25,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "pauseAfter": 0.55,
+      "narration": {
+        "hi": "उस दिन सबने सीखा, ध्यान से सुराग खोजो, और मिलकर मुश्किल हल करो। दोस्ती ही सबसे खूबसूरत रंग है!"
+      },
+      "visual": {
+        "area": "square",
+        "beat": "moral"
+      }
+    }
+  ]
+}

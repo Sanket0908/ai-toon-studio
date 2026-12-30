@@ -1,0 +1,2 @@
+file '/Users/sanket/personal/ai-toon-studio/videos/kids/animals/2026-12-26-10-elephant-tree/hi/revisions/visual-v3/silent.mp4'
+file '/Users/sanket/personal/ai-toon-studio/videos/kids/animals/2026-12-26-10-elephant-tree/hi/parent-endcard.mp4'

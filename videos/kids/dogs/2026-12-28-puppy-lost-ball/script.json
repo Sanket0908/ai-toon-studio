@@ -1,0 +1,135 @@
+{
+  "id": "kids/dogs/2026-12-28-puppy-lost-ball",
+  "title": "Where Did Pip's Red Ball Go?",
+  "titles": {
+    "en": "Where Did the Red Ball Go? 🐶🔴",
+    "hi": "पिल्लू की लाल गेंद कहाँ गई? 🐶🔴"
+  },
+  "description": {
+    "en": "Pip the puppy loses his red ball. Help Pip and Bunny follow the bounces and find the surprise hiding place.",
+    "hi": "पिल्लू की लाल गेंद खो गई। पिल्लू और खरगोश के साथ उछलती गेंद का पीछा करो और उसका छिपा हुआ ठिकाना ढूँढो।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": ["hi", "en"],
+  "status": "approved",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "WHERE DID IT GO?", "hi": "गेंद कहाँ गई?"}
+  },
+  "tags": ["puppy", "dog", "kids", "cartoon", "funny", "Tooniverse"],
+  "voices": {
+    "hi": {"provider": "kitten", "voice": "Priya", "speed": 1.02, "weights": "int4"},
+    "en": {"provider": "kitten", "voice": "Grace", "speed": 1.02, "weights": "int4"}
+  },
+  "characterVoices": {
+    "puppy": {
+      "hi": {"provider": "kitten", "voice": "Ananya", "speed": 1.04, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Max", "speed": 1.04, "weights": "int4"}
+    },
+    "bunny": {
+      "hi": {"provider": "kitten", "voice": "Arjun", "speed": 1.03, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Danny", "speed": 1.03, "weights": "int4"}
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "punch",
+      "pauseAfter": 0.18,
+      "narration": {
+        "en": "Boing! The red ball jumped right out of Pip's paws!",
+        "hi": "उछल! लाल गेंद पिल्लू के पंजों से कूद गई!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "puppy",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "wide",
+      "pauseAfter": 0.35,
+      "narration": {
+        "en": "Where did it go? Can you see it?",
+        "hi": "वह कहाँ गई? क्या तुम देख सकते हो?"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "bunny",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "right",
+      "pauseAfter": 0.2,
+      "narration": {
+        "en": "Look! It rolled behind the big bush!",
+        "hi": "देखो! वह बड़ी झाड़ी के पीछे लुढ़क गई!"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "puppy",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "punch",
+      "pauseAfter": 0.2,
+      "narration": {
+        "en": "I found a round red thing! Come out, ball!",
+        "hi": "मुझे एक गोल लाल चीज़ मिली! बाहर आओ, गेंद!"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "shake",
+      "pauseAfter": 0.22,
+      "narration": {
+        "en": "Pop! It was only a shiny soap bubble.",
+        "hi": "फट! वह तो सिर्फ़ एक चमकीला बुलबुला था।"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "bunny",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "pauseAfter": 0.2,
+      "narration": {
+        "en": "Pip, look down. You were sitting on the ball!",
+        "hi": "पिल्लू, नीचे देखो। तुम गेंद पर बैठे थे!"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.7,
+      "narration": {
+        "en": "The ball bounced again. Can you catch it this time?",
+        "hi": "गेंद फिर उछली। क्या इस बार तुम उसे पकड़ सकते हो?"
+      }
+    }
+  ]
+}

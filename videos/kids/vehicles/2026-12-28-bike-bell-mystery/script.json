@@ -1,0 +1,135 @@
+{
+  "id": "kids/vehicles/2026-12-28-bike-bell-mystery",
+  "title": "Who Rang the Bike Bell?",
+  "titles": {
+    "en": "Who Rang the Bike Bell? 🚲🔔",
+    "hi": "साइकिल की घंटी किसने बजाई? 🚲🔔"
+  },
+  "description": {
+    "en": "Ding ding! The yellow bike's bell rings all by itself. Help the little bike and the blue truck find the mystery rider.",
+    "hi": "टन टन! पीली साइकिल की घंटी अपने आप बजती है। छोटी साइकिल और नीले ट्रक के साथ रहस्यमय सवार को ढूँढो।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": ["hi", "en"],
+  "status": "approved",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "DING DING?!", "hi": "टन टन?!"}
+  },
+  "tags": ["bike", "truck", "kids", "cartoon", "vehicles", "Tooniverse"],
+  "voices": {
+    "hi": {"provider": "kitten", "voice": "Priya", "speed": 1.02, "weights": "int4"},
+    "en": {"provider": "kitten", "voice": "Grace", "speed": 1.02, "weights": "int4"}
+  },
+  "characterVoices": {
+    "beta": {
+      "hi": {"provider": "kitten", "voice": "Arjun", "speed": 1.04, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Max", "speed": 1.04, "weights": "int4"}
+    },
+    "chotu": {
+      "hi": {"provider": "kitten", "voice": "Ananya", "speed": 1.05, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Serena", "speed": 1.05, "weights": "int4"}
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.18,
+      "narration": {
+        "en": "Ding ding! The yellow bike's bell rang all by itself!",
+        "hi": "टन टन! पीली साइकिल की घंटी अपने आप बज गई!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "beta",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "Who rang my bell? Can you hear it again?",
+        "hi": "मेरी घंटी किसने बजाई? क्या तुम फिर सुन सकते हो?"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "boing",
+      "camera": "right",
+      "pauseAfter": 0.18,
+      "narration": {
+        "en": "The blue truck rolled over. Maybe the sound is in the box!",
+        "hi": "नीला ट्रक पास आया। शायद आवाज़ डिब्बे में है!"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "beta",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.22,
+      "narration": {
+        "en": "Open the box... empty! Where is the ringer?",
+        "hi": "डिब्बा खोलो... खाली! घंटी बजाने वाला कहाँ है?"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "shake",
+      "pauseAfter": 0.2,
+      "narration": {
+        "en": "Ding! The sound came from under the seat!",
+        "hi": "टन! आवाज़ सीट के नीचे से आई!"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "pauseAfter": 0.2,
+      "narration": {
+        "en": "Meow! I was tapping the bell with my paw!",
+        "hi": "म्याऊँ! मैं पंजे से घंटी बजा रही थी!"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.7,
+      "narration": {
+        "en": "The kitten got a ride. Ding ding! Who will ring it next?",
+        "hi": "बिल्ली को सवारी मिली। टन टन! अब घंटी कौन बजाएगा?"
+      }
+    }
+  ]
+}

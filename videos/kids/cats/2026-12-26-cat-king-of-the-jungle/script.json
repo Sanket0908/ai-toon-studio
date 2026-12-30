@@ -1,0 +1,113 @@
+{
+  "title": "The Cat Who Wanted to Roar",
+  "titles": {
+    "en": "This Cat Tried to Be the King of the Jungle 😂",
+    "hi": "बिल्ली बनी जंगल का राजा 😂"
+  },
+  "description": {
+    "en": "Chotu the cat tries very hard to roar like a lion.",
+    "hi": "छोटू बिल्ली शेर की तरह दहाड़ने की पूरी कोशिश करती है।"
+  },
+  "thumbnail": {
+    "shot": 3,
+    "text": {
+      "en": "WHO STOLE MY ROAR?",
+      "hi": "मेरी दहाड़ कहाँ गई?"
+    }
+  },
+  "tags": [
+    "funnycat",
+    "kids",
+    "cartoon",
+    "animation",
+    "Tooniverse"
+  ],
+  "id": "2026-12-26-cat-king-of-the-jungle",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "narration": {
+        "en": "Today, I'm the king of the jungle! Listen to my big roar!",
+        "hi": "आज मैं जंगल का राजा हूँ! सुनो मेरी ज़ोरदार दहाड़!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "boing",
+      "narration": {
+        "en": "Meow! Oh no. That was a tiny meow. Let me try again.",
+        "hi": "म्याऊँ! अरे नहीं। ये तो छोटी सी म्याऊँ थी। फिर से कोशिश करता हूँ।"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "bunny",
+      "delivery": "amused",
+      "mood": "happy",
+      "effect": "pop",
+      "narration": {
+        "en": "Your crown is made of cheese, Chotu!",
+        "hi": "छोटू, तुम्हारा ताज तो पनीर का है!"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "surprised",
+      "mood": "happy",
+      "effect": "magic",
+      "narration": {
+        "en": "Cheese? Forget being king. I'm the king of snacks!",
+        "hi": "पनीर? राजा बनना बाद में। पहले मैं नाश्ते का राजा बनूँगा!"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "narration": {
+        "en": "And Chotu ate his crown... every last cheesy bit!",
+        "hi": "और छोटू ने अपना पूरा ताज खा लिया... एक भी टुकड़ा नहीं छोड़ा!"
+      }
+    }
+  ],
+  "characterVoices": {
+    "bunny": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "EXAVITQu4vr4xnSDxMaL",
+        "name": "Sarah",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  }
+}

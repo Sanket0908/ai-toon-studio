@@ -1,0 +1,177 @@
+{
+  "characterVoices": {
+    "arjun": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "papa": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "chotu": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.5,
+  "id": "kids/vehicles/2026-12-26-little-tractor-school-bus",
+  "title": "छोटे ट्रैक्टर ने बस की मदद की! 🚜🚌",
+  "titles": {
+    "hi": "छोटे ट्रैक्टर ने बस की मदद की! 🚜🚌"
+  },
+  "description": {
+    "hi": "स्कूल बस का रास्ता रुक गया। छोटा ट्रैक्टर अपने दोस्त की मदद करने आता है।"
+  },
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "strictVoice": true,
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "बस फँस गई!"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "tractor",
+    "cartoon",
+    "kids",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "papa",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "अरे! पेड़ गिर गया! मैं स्कूल कैसे पहुँचूँगा?"
+      },
+      "pauseAfter": 1.2
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "right",
+      "narration": {
+        "hi": "घबराओ मत! छोटा ट्रैक्टर आ गया!"
+      },
+      "pauseAfter": 1.0
+    },
+    {
+      "n": 3,
+      "speaker": "arjun",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "इतना बड़ा पेड़? क्या तुम हटा पाओगे?"
+      },
+      "pauseAfter": 1.0
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "narration": {
+        "hi": "मेरे साथ गिनो! एक, दो, तीन!"
+      },
+      "pauseAfter": 1.8
+    },
+    {
+      "n": 5,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "खींचो! देखो, रास्ता साफ हो गया!"
+      },
+      "pauseAfter": 1.5
+    },
+    {
+      "n": 6,
+      "speaker": "papa",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "left",
+      "narration": {
+        "hi": "वाह! अब सब बच्चे स्कूल जाएँगे!"
+      },
+      "pauseAfter": 2.0
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "narration": {
+        "hi": "मिलकर काम करें तो सब आसान है!"
+      },
+      "pauseAfter": 1.0
+    }
+  ]
+}

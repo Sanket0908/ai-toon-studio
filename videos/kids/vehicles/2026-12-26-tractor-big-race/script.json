@@ -1,0 +1,187 @@
+{
+  "title": "The Little Tractor and the Big Race",
+  "titles": {
+    "en": "Can the Little Tractor Win This Race? 🚜",
+    "hi": "क्या छोटा ट्रैक्टर ये रेस जीतेगा? 🚜"
+  },
+  "description": {
+    "en": "A race car, a truck, and a little tractor race to a picnic. But a muddy surprise changes everything!",
+    "hi": "रेस कार, ट्रक और छोटा ट्रैक्टर पिकनिक के लिए रेस लगाते हैं। लेकिन बीच में एक मज़ेदार मुश्किल आ जाती है!"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "en": "WHO WILL WIN?",
+      "hi": "कौन जीतेगा?"
+    }
+  },
+  "tags": [
+    "cars",
+    "trucks",
+    "tractor",
+    "kids",
+    "cartoon",
+    "Tooniverse"
+  ],
+  "characterVoices": {
+    "arjun": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "papa": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "chotu": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  },
+  "id": "2026-12-26-tractor-big-race",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "arjun",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "punch",
+      "narration": {
+        "en": "Ready, set, go! This race car never loses!",
+        "hi": "तैयार... चलो! ये रेस कार कभी नहीं हारती!"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 2,
+      "speaker": "papa",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "en": "Oh no! A giant mud puddle! My truck is stuck!",
+        "hi": "अरे नहीं! कीचड़ का बड़ा गड्ढा! मेरा ट्रक फँस गया!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 3,
+      "speaker": "arjun",
+      "delivery": "curious",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "en": "The finish line is right there! Should I keep racing?",
+        "hi": "मंज़िल तो सामने है! क्या मैं आगे बढ़ूँ?"
+      },
+      "pauseAfter": 0.25
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "right",
+      "narration": {
+        "en": "Tractor to the rescue! Can you count to three with me?",
+        "hi": "ट्रैक्टर आया मदद के लिए! मेरे साथ तीन तक गिनोगे?"
+      },
+      "pauseAfter": 0.15
+    },
+    {
+      "n": 5,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "narration": {
+        "en": "One... two... three! Pull!",
+        "hi": "एक... दो... तीन! खींचो!"
+      },
+      "pauseAfter": 0.5
+    },
+    {
+      "n": 6,
+      "speaker": "papa",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "en": "Pop! I am free! But now we are all covered in mud!",
+        "hi": "फट! मैं निकल गया! अरे, अब तो हम सब कीचड़ में भर गए!"
+      },
+      "pauseAfter": 0.2
+    },
+    {
+      "n": 7,
+      "speaker": "arjun",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "en": "Then we will finish together! Three muddy champions!",
+        "hi": "तो साथ में रेस पूरी करेंगे! हम तीनों कीचड़ वाले चैंपियन हैं!"
+      },
+      "pauseAfter": 0.3
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "kids/nursery-rhymes/2026-12-28-three-ducks-count",
+  "title": "Three Little Ducks",
+  "titles": {
+    "en": "Count the Ducks! 1, 2, 3 🦆",
+    "hi": "बत्तखें गिनो! एक, दो, तीन 🦆"
+  },
+  "description": {
+    "en": "One duck jumps, then two. A third duck is hiding! Count along, then find the duck under the lily pad.",
+    "hi": "एक बत्तख कूदी, फिर दो। तीसरी बत्तख छिपी है! साथ में गिनो, फिर कमल के पत्ते के नीचे वाली बत्तख ढूँढो।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": ["hi", "en"],
+  "status": "approved",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicStyle": "nursery",
+  "musicVolume": 0.55,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "COUNT WITH ME!", "hi": "मेरे साथ गिनो!"}
+  },
+  "tags": ["nurseryrhyme", "counting", "ducks", "kids", "cartoon", "Tooniverse"],
+  "voices": {
+    "hi": {"provider": "kitten", "voice": "Priya", "speed": 1.0, "weights": "int4"},
+    "en": {"provider": "kitten", "voice": "Grace", "speed": 1.0, "weights": "int4"}
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "One little duck jumped in the pond. Splash!",
+        "hi": "एक नन्ही बत्तख तालाब में कूदी। छपाक!"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "wide",
+      "pauseAfter": 0.4,
+      "narration": {
+        "en": "Two little ducks! Can you count with me?",
+        "hi": "दो नन्ही बत्तखें! क्या तुम मेरे साथ गिनोगे?"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "right",
+      "pauseAfter": 0.35,
+      "narration": {
+        "en": "Wait! Who is hiding behind the tall reed?",
+        "hi": "रुको! ऊँचे नरकट के पीछे कौन छिपा है?"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "punch",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "Three little ducks! One, two, three!",
+        "hi": "तीन नन्ही बत्तखें! एक, दो, तीन!"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "shake",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Oh! The littlest duck went under the lily pad!",
+        "hi": "अरे! सबसे छोटी बत्तख कमल के पत्ते के नीचे चली गई!"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Peek! He was playing hide and seek.",
+        "hi": "झलक! वह तो लुका-छिपी खेल रहा था।"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "narrator",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.75,
+      "narration": {
+        "en": "One duck jumps again. Shall we count from the start?",
+        "hi": "एक बत्तख फिर कूदी। क्या हम शुरू से गिनें?"
+      }
+    }
+  ]
+}

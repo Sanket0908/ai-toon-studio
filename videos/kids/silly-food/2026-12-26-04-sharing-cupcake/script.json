@@ -1,0 +1,116 @@
+{
+  "title": "कपकेक ने रंगीन मिठास बाँटी! 🧁",
+  "titles": {
+    "hi": "कपकेक ने रंगीन मिठास बाँटी! 🧁"
+  },
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "रंगीन कपकेक!"
+    }
+  },
+  "description": {
+    "hi": "जन्मदिन के पिकनिक में छोटे कपकेक के पास बहुत सारे रंगीन स्प्रिंकल्स हैं। वह उन्हें अपने दोस्तों के साथ बाँट देता है।"
+  },
+  "tags": [
+    "hindi",
+    "kids",
+    "cartoon",
+    "cupcake",
+    "birthday",
+    "sharing",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "id": "kids/silly-food/2026-12-26-04-sharing-cupcake",
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.6,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "ओहो! रंगीन दाने उड़ गए! कौन बचाएगा मेरी सजावट?"
+      },
+      "mood": "tense",
+      "camera": "punch",
+      "effect": "boing",
+      "pauseAfter": 1.233
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "narration": {
+        "hi": "आज पिकनिक में छोटे कपकेक का जन्मदिन है।"
+      },
+      "mood": "happy",
+      "camera": "wide",
+      "effect": "magic",
+      "pauseAfter": 0.933
+    },
+    {
+      "n": 3,
+      "speaker": "bunny",
+      "narration": {
+        "hi": "वाह! तुम्हारे पास कितने रंग हैं! मेरे पास कुछ नहीं।"
+      },
+      "mood": "wonder",
+      "camera": "left",
+      "effect": "pop",
+      "pauseAfter": 0.933
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "रुको! सब रंग मैं अकेले क्यों रखूँ?"
+      },
+      "mood": "wonder",
+      "camera": "punch",
+      "effect": "",
+      "pauseAfter": 1.133
+    },
+    {
+      "n": 5,
+      "speaker": "chotu",
+      "narration": {
+        "hi": "लो, गुलाबी तुम्हारे लिए और पीला तुम्हारे लिए!"
+      },
+      "mood": "happy",
+      "camera": "right",
+      "effect": "magic",
+      "pauseAfter": 1.333
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "narration": {
+        "hi": "सबने मिलकर तीन सुंदर कपकेक सजाए।"
+      },
+      "mood": "happy",
+      "camera": "wide",
+      "effect": "pop",
+      "pauseAfter": 1.333
+    },
+    {
+      "n": 7,
+      "speaker": "bunny",
+      "narration": {
+        "hi": "बाँटने से मज़ा दोगुना हो गया! जन्मदिन मुबारक!"
+      },
+      "mood": "happy",
+      "camera": "wide",
+      "effect": "happy",
+      "pauseAfter": 0.8
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+kids/animals/2026-12-26-01-duckling-splash
+kids/animals/2026-12-26-02-puppy-balloon
+kids/silly-food/2026-12-26-03-dancing-mango
+kids/silly-food/2026-12-26-04-sharing-cupcake
+kids/science/2026-12-26-05-rainbow-cloud
+kids/science/2026-12-26-06-sunflower-seed
+kids/dolls/2026-12-26-07-rainy-treasure-hunt
+kids/learning/2026-12-26-08-robot-shapes
+kids/vehicles/2026-12-26-09-rainbow-train
+kids/animals/2026-12-26-10-elephant-tree
+kids/long-form/2026-12-26-lost-moon-lantern
+kids/long-form/2026-12-26-village-festival-mystery

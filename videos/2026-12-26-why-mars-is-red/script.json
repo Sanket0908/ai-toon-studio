@@ -1,0 +1,255 @@
+{
+  "title": "Why Is Mars Red?",
+  "titles": {
+    "en": "Why Is Mars Red?",
+    "hi": "मंगल ग्रह लाल क्यों है?"
+  },
+  "description": {
+    "en": "Tara and Kabir travel with Robot to discover the rusty secret behind the Red Planet.",
+    "hi": "तारा और कबीर रोबोट के साथ लाल ग्रह के रहस्य की खोज करने निकलते हैं।"
+  },
+  "format": "canvas_cartoon",
+  "film": "story",
+  "aspect": "9:16",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "thumbnail": {
+    "shot": 4,
+    "text": {
+      "en": "THE RUSTY PLANET!",
+      "hi": "जंग भरा ग्रह!"
+    }
+  },
+  "tags": [
+    "animation",
+    "space",
+    "science",
+    "mars",
+    "education"
+  ],
+  "sources": [],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "tara",
+      "mood": "wonder",
+      "effect": "magic",
+      "narration": {
+        "en": "Look up at the night sky! Why is that mysterious planet glowing bright red?",
+        "hi": "रात के आसमान में देखो! वह रहस्यमयी ग्रह इतना लाल क्यों चमक रहा है?"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [
+          {
+            "character": "tara",
+            "action": "point",
+            "emotion": "shock"
+          },
+          {
+            "character": "kabir",
+            "action": "enter",
+            "emotion": "happy"
+          }
+        ],
+        "props": [
+          {
+            "type": "mars"
+          },
+          {
+            "type": "star"
+          }
+        ],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "kabir",
+      "mood": "tense",
+      "effect": "alarm",
+      "narration": {
+        "en": "Is Mars covered in hot, raging fire? Let us find out!",
+        "hi": "क्या मंगल ग्रह दहकती हुई आग से भरा है? चलो पता लगाते हैं!"
+      },
+      "stage": {
+        "background": "space",
+        "actors": [
+          {
+            "character": "kabir",
+            "action": "shake",
+            "emotion": "shock"
+          }
+        ],
+        "props": [
+          {
+            "type": "mars"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "robot",
+      "mood": "wonder",
+      "effect": "launch",
+      "narration": {
+        "en": "Robot is ready for takeoff! Time for our grand space journey.",
+        "hi": "रोबोट उड़ान भरने के लिए तैयार है! अंतरिक्ष यात्रा शुरू करते हैं।"
+      },
+      "stage": {
+        "background": "earth",
+        "actors": [
+          {
+            "character": "robot",
+            "action": "wave",
+            "emotion": "happy"
+          },
+          {
+            "character": "tara",
+            "action": "jump",
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "type": "ship"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "robot",
+      "mood": "wonder",
+      "effect": "pop",
+      "narration": {
+        "en": "Mars is not burning at all! In fact, it is freezing cold.",
+        "hi": "मंगल ग्रह बिल्कुल भी जल नहीं रहा है! बल्कि यह तो बेहद ठंडा है।"
+      },
+      "stage": {
+        "background": "mars",
+        "actors": [
+          {
+            "character": "robot",
+            "action": "point",
+            "emotion": "happy"
+          },
+          {
+            "character": "tara",
+            "action": "walk",
+            "emotion": "shock"
+          }
+        ],
+        "props": [
+          {
+            "type": "crystal"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "heat",
+      "narration": {
+        "en": "The Martian soil is full of iron minerals that rusted over time.",
+        "hi": "मंगल की मिट्टी में ढेर सारा लोहा है, जिसमें समय के साथ जंग लग गया।"
+      },
+      "stage": {
+        "background": "diagram",
+        "actors": [
+          {
+            "character": "robot",
+            "action": "hold",
+            "emotion": "happy"
+          }
+        ],
+        "props": [
+          {
+            "type": "drawing"
+          },
+          {
+            "type": "mars"
+          }
+        ],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "tara",
+      "mood": "happy",
+      "effect": "boing",
+      "narration": {
+        "en": "Giant dust storms blew the red rusty powder across the whole sky!",
+        "hi": "विशाल तूफानों ने इस लाल जंग भरी धूल को पूरे आसमान में उड़ा दिया!"
+      },
+      "stage": {
+        "background": "mars",
+        "actors": [
+          {
+            "character": "tara",
+            "action": "float",
+            "emotion": "joy"
+          },
+          {
+            "character": "kabir",
+            "action": "float",
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "type": "mars"
+          }
+        ],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "kabir",
+      "mood": "happy",
+      "effect": "happy",
+      "narration": {
+        "en": "Mars is not made of fire—it is simply a giant rusty wonderland!",
+        "hi": "मंगल कोई आग का गोला नहीं—यह बस एक विशाल जंग लगी अनोखी दुनिया है!"
+      },
+      "stage": {
+        "background": "future",
+        "actors": [
+          {
+            "character": "kabir",
+            "action": "jump",
+            "emotion": "joy"
+          },
+          {
+            "character": "tara",
+            "action": "dance",
+            "emotion": "joy"
+          },
+          {
+            "character": "robot",
+            "action": "wave",
+            "emotion": "joy"
+          }
+        ],
+        "props": [
+          {
+            "type": "heart"
+          }
+        ],
+        "fx": "confetti"
+      }
+    }
+  ],
+  "status": "draft_awaiting_approval",
+  "id": "2026-12-26-why-mars-is-red"
+}

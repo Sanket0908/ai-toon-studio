@@ -1,0 +1,116 @@
+{
+  "id": "kids/animals/2026-12-26-10-elephant-tree",
+  "title": "नन्हा हाथी और प्यासा पेड़ 🐘🌱",
+  "titles": {
+    "hi": "नन्हा हाथी और प्यासा पेड़ 🐘🌱"
+  },
+  "description": {
+    "hi": "नन्हा हाथी मुरझाए पेड़ की मदद करता है। दया, दोस्ती और प्रकृति का ख्याल रखने की प्यारी हिंदी कहानी।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.46,
+  "languages": [
+    "hi"
+  ],
+  "voiceProfile": "kitten",
+  "status": "rendered",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "पेड़ उदास क्यों?"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "elephant",
+    "trees",
+    "nature",
+    "cartoon",
+    "kids",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "ओह! नन्हा पेड़ धूप में मुरझा रहा था।"
+      },
+      "pauseAfter": 1.411
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "hi": "दोस्त, उदास मत हो। तुम्हें पानी चाहिए!"
+      },
+      "pauseAfter": 1.411
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "boing",
+      "camera": "right",
+      "narration": {
+        "hi": "हाथी ने तालाब में अपनी सूँड़ डाली।"
+      },
+      "pauseAfter": 1.561
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "right",
+      "narration": {
+        "hi": "पानी लाया! अब पेड़ की जड़ें सींचूँगा।"
+      },
+      "pauseAfter": 1.611
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "hi": "छप छप! उसने मिट्टी में पानी डाला।"
+      },
+      "pauseAfter": 1.711
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "wide",
+      "narration": {
+        "hi": "कुछ दिन बीते। हरे पत्ते वापस आ गए!"
+      },
+      "pauseAfter": 1.811
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "अब हम दोनों खुश हैं। पेड़ों का ख्याल रखो!"
+      },
+      "pauseAfter": 1.5
+    }
+  ]
+}

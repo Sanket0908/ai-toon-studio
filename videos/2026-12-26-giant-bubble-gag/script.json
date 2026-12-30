@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-26-giant-bubble-gag",
+  "title": "Chotu vs. the IMPOSSIBLE Bubble 🐱🫧",
+  "format": "local_blender_3d",
+  "series": "Chotu's Tiny Adventures",
+  "audience": "family-friendly visual comedy; per-video audience determination",
+  "languages": [
+    "none"
+  ],
+  "runtime_seconds": 12,
+  "engine": "engines/blender/scenes/kitten_bubble.py",
+  "story": [
+    "A soap bubble drifts just out of reach of a curious kitten.",
+    "Two exaggerated failed swats and a jump.",
+    "The bubble settles onto his nose, expands and pops; kitten goes tumbling into a silly startled sit.",
+    "A tiny new bubble floats upward, looping back to the beginning."
+  ],
+  "audio": "Original procedural sound effects only; no music.",
+  "render_command": "npm run blender -- kitten_bubble 2026-12-26-giant-bubble-gag"
+}

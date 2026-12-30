@@ -1,0 +1,148 @@
+{
+  "id": "teens-adults/emotional-stories/2026-12-28-rent-due-friday",
+  "title": "Rent Due Friday",
+  "titles": {
+    "en": "His Rent Was Due Friday. Then Someone Knocked.",
+    "hi": "शुक्रवार को किराया देना था। फिर किसी ने दरवाज़ा खटखटाया।"
+  },
+  "description": {
+    "en": "Arjun counts the last of his money. The rent is due on Friday. Then his neighbour knocks with an envelope. An original story for adults. Not sponsored.",
+    "hi": "अर्जुन अपने आखिरी पैसे गिनता है। शुक्रवार को किराया देना है। फिर पड़ोसी एक लिफ़ाफ़ा लेकर दरवाज़ा खटखटाते हैं। बड़ों के लिए एक मौलिक कहानी। यह प्रायोजित नहीं है।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": ["hi", "en"],
+  "status": "approved",
+  "audience": "teens and adults; primary audience 18-40",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicVolume": 0.42,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "RENT DUE FRIDAY", "hi": "शुक्रवार को किराया"}
+  },
+  "tags": ["emotionalstory", "kindness", "shorts", "animation", "life", "Tooniverse"],
+  "voices": {
+    "hi": {"provider": "kitten", "voice": "Priya", "speed": 0.98, "weights": "int4"},
+    "en": {"provider": "kitten", "voice": "Grace", "speed": 0.98, "weights": "int4"}
+  },
+  "characterVoices": {
+    "arjun": {
+      "hi": {"provider": "kitten", "voice": "Arjun", "speed": 0.98, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Danny", "speed": 0.98, "weights": "int4"}
+    },
+    "papa": {
+      "hi": {"provider": "kitten", "voice": "Vikram", "speed": 0.96, "weights": "int4"},
+      "en": {"provider": "kitten", "voice": "Max", "speed": 0.96, "weights": "int4"}
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "nervously",
+      "mood": "tense",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.25,
+      "narration": {
+        "en": "Rent was due on Friday. Arjun had only three notes left.",
+        "hi": "शुक्रवार को किराया देना था। अर्जुन के पास सिर्फ़ तीन नोट बचे थे।"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "arjun",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "If I ask for more time, they might ask me to leave.",
+        "hi": "अगर और समय माँगा, तो शायद मुझे घर छोड़ना पड़े।"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "right",
+      "pauseAfter": 0.25,
+      "narration": {
+        "en": "Then someone knocked. An envelope slid under the door.",
+        "hi": "फिर किसी ने दरवाज़ा खटखटाया। एक लिफ़ाफ़ा दरवाज़े के नीचे से आया।"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "arjun",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Inside was the missing rent, and a small note.",
+        "hi": "अंदर बाकी किराया था, और एक छोटी सी चिट्ठी।"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "papa",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "Last month you fixed the stairs light for free. This is my turn.",
+        "hi": "पिछले महीने तुमने सीढ़ियों की बत्ती मुफ़्त में ठीक की थी। अब मेरी बारी है।"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "arjun",
+      "delivery": "relieved",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "I only changed a bulb. You did not have to do this.",
+        "hi": "मैंने तो सिर्फ़ बल्ब बदला था। आपको यह करने की ज़रूरत नहीं थी।"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "papa",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Kindness is not a bill. It just finds its way back.",
+        "hi": "दयालुता कोई बिल नहीं होती। वह बस वापस रास्ता ढूँढ लेती है।"
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.8,
+      "narration": {
+        "en": "On Friday, the rent was paid. And the stairs light stayed on.",
+        "hi": "शुक्रवार को किराया भर गया। और सीढ़ियों की बत्ती जलती रही।"
+      }
+    }
+  ]
+}

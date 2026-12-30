@@ -1,0 +1,52 @@
+{
+  "papa": {
+    "name": { "hi": "पापा", "en": "Dad", "kn": "ಅಪ್ಪ" },
+    "art": { "portrait": "assets/characters/papa/portrait.jpg" },
+    "look": {
+      "skin": "#C98B5E", "hair": "#2B2B2B", "hairStyle": "receding",
+      "shirt": "#3E6FB0", "pants": "#3A3A48", "mustache": true, "glasses": true, "height": 1.0, "belly": true
+    },
+    "voices": {
+      "hi": { "provider": "parler", "description": "Rohit speaks in a deep, slightly stern and very expressive voice at a moderate pace, with very clear audio and no background noise." },
+      "kn": { "provider": "parler", "description": "Suresh speaks in a deep, slightly stern and very expressive voice at a moderate pace, with very clear audio and no background noise." },
+      "en": { "provider": "kokoro", "voice": "am_onyx", "speed": 0.95 }
+    }
+  },
+  "beta": {
+    "name": { "hi": "बेटा", "en": "Son", "kn": "ಮಗ" },
+    "art": { "portrait": "assets/characters/beta/portrait.jpg" },
+    "look": {
+      "skin": "#D49A6A", "hair": "#1E1E1E", "hairStyle": "spiky",
+      "shirt": "#F2A93B", "pants": "#4A5A7A", "height": 0.82
+    },
+    "voices": {
+      "hi": { "provider": "parler", "description": "Aman speaks in a young, energetic, playful and expressive voice at a fast pace, with very clear audio and no background noise." },
+      "kn": { "provider": "parler", "description": "Chetan speaks in a young, energetic, playful and expressive voice at a fast pace, with very clear audio and no background noise." },
+      "en": { "provider": "kokoro", "voice": "am_puck", "speed": 1.08 }
+    }
+  },
+  "mummy": {
+    "name": { "hi": "मम्मी", "en": "Mom", "kn": "ಅಮ್ಮ" },
+    "look": {
+      "skin": "#C98B5E", "hair": "#1A1A1A", "hairStyle": "bun",
+      "shirt": "#C2185B", "pants": "#C2185B", "bindi": true, "height": 0.95
+    },
+    "voices": {
+      "hi": { "provider": "parler", "description": "Divya speaks in an animated, dramatic and very expressive voice at a moderate pace, with very clear audio and no background noise." },
+      "kn": { "provider": "parler", "description": "Anu speaks in an animated, dramatic and very expressive voice at a moderate pace, with very clear audio and no background noise." },
+      "en": { "provider": "kokoro", "voice": "af_heart", "speed": 1.0 }
+    }
+  },
+  "dadi": {
+    "name": { "hi": "दादी", "en": "Grandma", "kn": "ಅಜ್ಜಿ" },
+    "look": {
+      "skin": "#B9825A", "hair": "#E0E0E0", "hairStyle": "bun",
+      "shirt": "#EDE7D9", "pants": "#EDE7D9", "glasses": true, "bindi": true, "height": 0.85
+    },
+    "voices": {
+      "hi": { "provider": "parler", "description": "Rani speaks slowly in an older, warm and slightly shaky voice, with very clear audio and no background noise." },
+      "kn": { "provider": "parler", "description": "Vidya speaks slowly in an older, warm and slightly shaky voice, with very clear audio and no background noise." },
+      "en": { "provider": "kokoro", "voice": "bf_emma", "speed": 0.88 }
+    }
+  }
+}

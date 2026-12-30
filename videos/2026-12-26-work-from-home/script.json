@@ -1,0 +1,65 @@
+{
+  "id": "2026-12-26-work-from-home",
+  "title": "Working from home sounded easier 😂",
+  "background": "livingroom",
+  "languages": [
+    "en"
+  ],
+  "hook": {
+    "en": "Working from home be like…"
+  },
+  "cast": {
+    "beta": "beta",
+    "papa": "papa"
+  },
+  "audience": "teens_desi_comedy",
+  "format": "short",
+  "description": "When your family finds out you're working from home, they have their own job list ready. Original Tooniverse animated comedy. #Shorts #Animation #Relatable",
+  "tags": [
+    "work from home",
+    "relatable comedy",
+    "animated shorts",
+    "family humor",
+    "Tooniverse"
+  ],
+  "lines": [
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "Dad, I work from home today. I'm in meetings all morning."
+      }
+    },
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "Perfect! The groceries need picking up, and the laundry needs folding."
+      }
+    },
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "I can't. My manager expects a status update in ten minutes!"
+      }
+    },
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "Tell him the kitchen project is behind schedule."
+      },
+      "pauseAfter": 0.6
+    },
+    {
+      "speaker": "beta",
+      "text": {
+        "en": "Dad, you're not my manager!"
+      }
+    },
+    {
+      "speaker": "papa",
+      "text": {
+        "en": "Then why are all your snacks on my payroll?"
+      },
+      "pauseAfter": 0.9
+    }
+  ]
+}

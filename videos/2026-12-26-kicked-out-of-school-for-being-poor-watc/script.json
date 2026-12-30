@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-26-kicked-out-of-school-for-being-poor-watc",
+  "audience": "all_ages_visual",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "hero": "Chotu, a small poor orange tabby kitten in a torn blue shirt (recurring hero)",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg"
+  },
+  "title": "Kicked Out of School for Being Poor... Watch Till End 😭",
+  "logline": "Chotu wants to buy a school uniform to make his late father proud, but a bully destroys his recycled cans until a rescued duckling changes his fate.",
+  "hook_text": "They locked him outside the gate 😭",
+  "shots": [
+    {
+      "beat": "HOOK",
+      "seconds": 6,
+      "action": "Chotu in his torn blue shirt is thrown backward out of golden school gates into wet dirt, clutching an empty pencil box while rich student cats in shiny blazers laugh point-blank.",
+      "emotion": "Crushed humiliation",
+      "caption": "Too poor to enter",
+      "sound": "Sad dramatic violin + gate slam and harsh mocking laughter SFX"
+    },
+    {
+      "beat": "WHY",
+      "seconds": 8,
+      "action": "Chotu wipes his tears and pulls a creased photo from his chest: his late father wearing a graduation cap with a big smile; Chotu clutches it tightly to his heart.",
+      "emotion": "Deep devotion",
+      "caption": "Daddy's big dream",
+      "sound": "Nostalgic gentle music box + soft heartbeat SFX"
+    },
+    {
+      "beat": "OBSTACLE",
+      "seconds": 8,
+      "action": "Chotu drags a huge burlap sack of collected aluminum cans toward the recycling counter; Bully Bulldog stomps the bag open and kicks all the cans down a deep street drain.",
+      "emotion": "Horrified panic",
+      "caption": "Bully ruins everything!",
+      "sound": "Fast tense drum roll + metal clattering and drain rattle SFX"
+    },
+    {
+      "beat": "LOW",
+      "seconds": 7,
+      "action": "Under gloomy grey skies, Chotu reaches frantically into the dark drain grating, cutting his paws on empty metal; he sits back on the curb, sobbing into his dirty sleeves.",
+      "emotion": "Hopeless grief",
+      "caption": "Nothing left",
+      "sound": "Somatic crying violins + distant thunder and quiet whimper SFX"
+    },
+    {
+      "beat": "TURN",
+      "seconds": 8,
+      "action": "Hearing faint squeaks, Chotu spots a fluffy yellow duckling trapped inside the churning storm drain; Chotu tears a strip from his blue shirt, ropes it around the grate, and fishes the baby duck to safety.",
+      "emotion": "Selfless focus",
+      "caption": "Tiny hero acts",
+      "sound": "Heartwarming rising strings + baby duck quack and rope pull SFX"
+    },
+    {
+      "beat": "PAYOFF",
+      "seconds": 9,
+      "action": "The duckling's mother—the wealthy School Principal Swan—gifts Chotu a sparkling custom golden uniform and leads him through the gates as top student, while the Bully Bulldog gets handed a cleaning mop outside in the dirt.",
+      "emotion": "Proud ecstatic joy",
+      "caption": "Dreams come true!",
+      "sound": "Grand orchestral victory melody + school bell chime and cheering SFX"
+    }
+  ],
+  "review": {
+    "index": 1,
+    "clarity": 9,
+    "emotion": 9,
+    "payoff": 9,
+    "hook": 9,
+    "originality": 8,
+    "overall": 8.8,
+    "problems": [
+      "The turn is slightly coincidental (a duckling falling into the exact drain), though Chotu using his shirt makes it an active rescue.",
+      "Principal Swan appearing instantly on the street corner feels a bit sudden without a brief visual setup."
+    ],
+    "fix": "In Shot 3, show the Swan Principal dropping her duckling near the drain in the background of the recycling shop so her presence in Shot 6 is organic rather than a sudden convenience."
+  }
+}

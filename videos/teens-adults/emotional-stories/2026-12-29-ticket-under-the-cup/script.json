@@ -1,0 +1,191 @@
+{
+  "id": "teens-adults/emotional-stories/2026-12-29-ticket-under-the-cup",
+  "title": "The Ticket Under the Cup",
+  "titles": {
+    "en": "He Turned the Unknown Call Face Down. Then the Last Bus Came.",
+    "hi": "उसने अनजान कॉल उल्टी कर दी। फिर आखिरी बस आ गई।"
+  },
+  "description": {
+    "en": "Arjun ignores an unknown number and runs for his mother's last bus. She is not on it. An original story for adults. Not sponsored.",
+    "hi": "अर्जुन एक अनजान नंबर को नज़रअंदाज़ करके माँ की आखिरी बस लेने दौड़ता है। माँ बस में नहीं हैं। बड़ों के लिए एक मौलिक कहानी। यह प्रायोजित नहीं है।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "teens and adults; primary audience 18-40",
+  "voiceProfile": "kitten",
+  "strictVoice": true,
+  "audioMix": "studio",
+  "musicVolume": 0.42,
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "en": "UNKNOWN CALL",
+      "hi": "अनजान कॉल"
+    }
+  },
+  "tags": [
+    "emotionalstory",
+    "family",
+    "mother",
+    "shorts",
+    "animation",
+    "Tooniverse"
+  ],
+  "voices": {
+    "hi": {
+      "provider": "kitten",
+      "voice": "Priya",
+      "speed": 0.98,
+      "weights": "int4"
+    },
+    "en": {
+      "provider": "kitten",
+      "voice": "Grace",
+      "speed": 0.98,
+      "weights": "int4"
+    }
+  },
+  "characterVoices": {
+    "arjun": {
+      "hi": {
+        "provider": "kitten",
+        "voice": "Arjun",
+        "speed": 0.98,
+        "weights": "int4"
+      },
+      "en": {
+        "provider": "kitten",
+        "voice": "Danny",
+        "speed": 0.98,
+        "weights": "int4"
+      }
+    },
+    "nani": {
+      "hi": {
+        "provider": "kitten",
+        "voice": "Ananya",
+        "speed": 0.97,
+        "weights": "int4"
+      },
+      "en": {
+        "provider": "kitten",
+        "voice": "Serena",
+        "speed": 0.97,
+        "weights": "int4"
+      }
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "punch",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "An unknown number called Arjun again. He turned the phone over.",
+        "hi": "एक अनजान नंबर ने अर्जुन को फिर कॉल किया। उसने फ़ोन उल्टा कर दिया।"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "arjun",
+      "delivery": "nervously",
+      "mood": "tense",
+      "effect": "",
+      "camera": "wide",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "Ma's last bus is at nine forty. I have to be there.",
+        "hi": "माँ की आखिरी बस नौ चालीस पर है। मुझे वहाँ होना है।"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "",
+      "camera": "left",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "That morning he left her ticket under a cup at the tea stall.",
+        "hi": "उस सुबह उसने माँ का टिकट चाय की दुकान पर कप के नीचे रख दिया था।"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "arjun",
+      "delivery": "sad",
+      "mood": "tense",
+      "effect": "",
+      "camera": "punch",
+      "pauseAfter": 0.32,
+      "narration": {
+        "en": "Ma, pick up. Please.",
+        "hi": "माँ, फ़ोन उठाओ। प्लीज़।"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "launch",
+      "camera": "right",
+      "pauseAfter": 0.28,
+      "narration": {
+        "en": "The last bus came. She was not on it. The unknown number rang again.",
+        "hi": "आखिरी बस आई। माँ उसमें नहीं थीं। अनजान नंबर फिर बजा।"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "arjun",
+      "delivery": "nervously",
+      "mood": "tense",
+      "effect": "",
+      "camera": "shake",
+      "pauseAfter": 0.3,
+      "narration": {
+        "en": "Not now. I have to find her.",
+        "hi": "अभी नहीं। मुझे उन्हें ढूँढना है।"
+      }
+    },
+    {
+      "n": 7,
+      "speaker": "nani",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "pauseAfter": 0.32,
+      "narration": {
+        "en": "Beta, my phone died. I called from this one. I waited by the ticket.",
+        "hi": "बेटा, मेरा फ़ोन बंद हो गया। मैंने इसी से कॉल किया। मैं टिकट के पास इंतज़ार कर रही थी।"
+      }
+    },
+    {
+      "n": 8,
+      "speaker": "narrator",
+      "delivery": "warmly",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "pauseAfter": 0.8,
+      "narration": {
+        "en": "He turned the phone face up. Two tickets sat between them.",
+        "hi": "उसने फ़ोन सीधा किया। दोनों टिकट उनके बीच रखे थे।"
+      }
+    }
+  ]
+}

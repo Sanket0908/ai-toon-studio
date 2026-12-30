@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-26-black-hole-time",
+  "status": "rendered",
+  "film": "black-hole",
+  "title": "He Spent 10 Minutes Near a Black Hole… 50 Years Passed on Earth 😱",
+  "format": "canvas_cartoon",
+  "aspect": "9:16",
+  "runtime_seconds": 57.1,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "style": "Original colorful 2D cartoon rendered locally",
+  "characters": [
+    "Kabir: adult astronaut with a white spacesuit and an orange stripe",
+    "Meera: Kabir's daughter, 8 years old at the beginning, with a yellow scarf"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "time": "0:00–0:06",
+      "visual": "Kabir's small spaceship shakes in front of a gigantic black hole surrounded by a blazing orange ring. A child's drawing floats inside the cockpit window.",
+      "narration": {
+        "en": "Kabir spent ten minutes near this black hole. When he came home, his daughter was older than him.",
+        "hi": "कबीर इस ब्लैक होल के पास सिर्फ़ दस मिनट रहा। जब वो घर लौटा, तो उसकी बेटी उससे भी बड़ी हो चुकी थी।"
+      },
+      "mood": "tense",
+      "effect": "magic"
+    },
+    {
+      "n": 2,
+      "time": "0:06–0:11",
+      "visual": "Flashback: on a launch platform, eight-year-old Meera hands Kabir a drawing of the two of them holding hands. He tucks it into his suit and hugs her.",
+      "narration": {
+        "en": "Before leaving, he promised Meera he'd be back before her birthday.",
+        "hi": "जाने से पहले उसने मीरा से वादा किया था कि वो उसके जन्मदिन से पहले लौट आएगा।"
+      },
+      "mood": "happy",
+      "effect": "pop"
+    },
+    {
+      "n": 3,
+      "time": "0:11–0:19",
+      "visual": "The spaceship approaches the black hole. Light bends around its dark center, and glowing gas spirals inward.",
+      "narration": {
+        "en": "A black hole's gravity is so strong that, past a boundary called the event horizon, nothing can escape. Not even light.",
+        "hi": "ब्लैक होल का गुरुत्वाकर्षण इतना ताकतवर होता है कि इवेंट होराइज़न नाम की सीमा पार करने के बाद कुछ भी वापस नहीं आ सकता। यहाँ तक कि रोशनी भी नहीं।"
+      },
+      "mood": "wonder",
+      "effect": ""
+    },
+    {
+      "n": 4,
+      "time": "0:19–0:25",
+      "visual": "Red warning lights flash inside the cockpit. The ship is pulled closer. Kabir struggles with the controls while the drawing floats beside him.",
+      "narration": {
+        "en": "Suddenly, the engines failed. The ship drifted closer. Kabir had only minutes to restart them.",
+        "hi": "अचानक इंजन बंद हो गए। जहाज़ और पास खिंचने लगा। कबीर के पास उन्हें दोबारा चालू करने के लिए कुछ ही मिनट थे।"
+      },
+      "mood": "tense",
+      "effect": "alarm"
+    },
+    {
+      "n": 5,
+      "time": "0:25–0:32",
+      "visual": "Split view: Kabir's cockpit clock moves slowly, while distant stars and a clock on Earth race forward.",
+      "narration": {
+        "en": "Near a black hole, time itself slows down. This is real. It's called gravitational time dilation.",
+        "hi": "ब्लैक होल के पास समय भी धीमा हो जाता है। ये सच है। इसे ग्रेविटेशनल टाइम डाइलेशन कहते हैं।"
+      },
+      "mood": "tense",
+      "effect": ""
+    },
+    {
+      "n": 6,
+      "time": "0:32–0:36",
+      "visual": "Kabir slams a switch. The engines burst to life, and the ship shoots away from the black hole into open space.",
+      "narration": {
+        "en": "At the last second, the engines roared back. Kabir escaped.",
+        "hi": "आख़िरी पल में इंजन चालू हो गए। कबीर बच निकला।"
+      },
+      "mood": "tense",
+      "effect": "launch"
+    },
+    {
+      "n": 7,
+      "time": "0:36–0:42",
+      "visual": "Kabir lands on Earth. The old launch site is now a futuristic spaceport. He steps out, confused.",
+      "narration": {
+        "en": "He hurried home for Meera's birthday. But the world he landed on was fifty years older.",
+        "hi": "वो मीरा के जन्मदिन के लिए जल्दी से घर लौटा। लेकिन धरती पर पचास साल बीत चुके थे।"
+      },
+      "mood": "wonder",
+      "effect": "launch"
+    },
+    {
+      "n": 8,
+      "time": "0:42–0:47",
+      "visual": "An elderly woman wearing the same yellow scarf walks toward him, holding a faded copy of the drawing. Kabir pulls out his original drawing. Tears fill his eyes, and they embrace.",
+      "narration": {
+        "en": "Then an old woman stepped forward. It was Meera. She whispered, \"I knew you'd come back, Papa.\"",
+        "hi": "तभी एक बुज़ुर्ग महिला आगे आई। वो मीरा थी। उसने धीरे से कहा, \"मुझे पता था, आप वापस आएँगे, पापा।\""
+      },
+      "mood": "happy",
+      "effect": "magic"
+    },
+    {
+      "n": 9,
+      "time": "0:47–0:57",
+      "visual": "Meera brings her own little granddaughter forward. The child holds up a new drawing of three generations together. The camera rises toward the stars.",
+      "narration": {
+        "en": "This story is fiction, but the science is real. Even astronauts on the space station age a tiny bit slower than people on Earth.",
+        "hi": "ये कहानी काल्पनिक है, लेकिन साइंस असली है। अंतरिक्ष स्टेशन पर रहने वाले अंतरिक्ष यात्री भी धरती के लोगों से थोड़ा धीरे बूढ़े होते हैं।"
+      },
+      "mood": "happy",
+      "effect": "happy"
+    }
+  ],
+  "notes": "The ten-minute visit and fifty-year difference are fictional values. Show a small 'Fictional story based on real science' label at the start.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/",
+    "https://www.nasa.gov/humans-in-space/the-astronaut-twin-study/"
+  ]
+}

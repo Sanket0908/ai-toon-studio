@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-26-kitten-ladybug-rescue",
+  "title": "Tiny Ladybug Needed a Friend 🐞🐱",
+  "series": "kindness-in-the-garden",
+  "audience": "family-friendly, actual per-video assessment required",
+  "format": "local_blender_3d",
+  "languages": [
+    "none"
+  ],
+  "description": "A curious little kitten notices a ladybug stuck on her back and gently helps her fly again.",
+  "engine": "engines/video/blender_kitten_garden.py",
+  "runtime_seconds": 12,
+  "beats": [
+    "Ladybug wiggles upside-down; the kitten looks down with concern.",
+    "The kitten gently reaches and flips the ladybug upright.",
+    "The ladybug flutters around the delighted kitten."
+  ],
+  "audio": "No music; silent visual story."
+}

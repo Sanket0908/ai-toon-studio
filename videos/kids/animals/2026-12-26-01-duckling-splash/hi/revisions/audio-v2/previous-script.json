@@ -1,0 +1,121 @@
+{
+  "id": "2026-12-26-01-duckling-splash",
+  "title": "नन्ही बतख की छपाक! 🐥💦",
+  "titles": {
+    "hi": "नन्ही बतख की छपाक! 🐥💦"
+  },
+  "description": {
+    "hi": "तालाब में मस्ती करती नन्ही बतख सीखती है कि दोस्तों के साथ प्यार और ध्यान से खेलना चाहिए।"
+  },
+  "thumbnail": {
+    "shot": 3,
+    "text": {
+      "hi": "छपाक! रुको!"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "animalcartoon",
+    "kids",
+    "friendship",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.5,
+  "animation": "enhanced",
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "left",
+      "narration": {
+        "hi": "छपाक! वाह! पानी में कूदना कितना मज़ेदार है!"
+      },
+      "pauseAfter": 1.133
+    },
+    {
+      "n": 2,
+      "speaker": "bunny",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "अरे! बतख, मेरी सारी पूँछ भीग गई!"
+      },
+      "pauseAfter": 1.333
+    },
+    {
+      "n": 3,
+      "speaker": "chotu",
+      "delivery": "surprised",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "ओह! तुम खुश नहीं हो? मैं तो बस खेल रही थी।"
+      },
+      "pauseAfter": 1.233
+    },
+    {
+      "n": 4,
+      "speaker": "bunny",
+      "delivery": "sad",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "wide",
+      "narration": {
+        "hi": "हम खेलेंगे, मगर पानी धीरे उछालना, ठीक है?"
+      },
+      "pauseAfter": 1.433
+    },
+    {
+      "n": 5,
+      "speaker": "chotu",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "अच्छा! देखो, अब मैं आराम से तैरूँगी।"
+      },
+      "pauseAfter": 1.533
+    },
+    {
+      "n": 6,
+      "speaker": "bunny",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "वाह! चलो, कमल के फूलों की सैर करें!"
+      },
+      "pauseAfter": 1.633
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "hi": "दोस्तों का ध्यान रखो, तभी खेल में मज़ा आता है!"
+      },
+      "pauseAfter": 1.1
+    }
+  ]
+}

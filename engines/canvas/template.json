@@ -1,0 +1,135 @@
+{
+  "title": "Why Did the Star Hide in the Bush?",
+  "titles": {
+    "en": "Why Did the Star Hide in the Bush?",
+    "hi": "तारा झाड़ी में क्यों छिपा?"
+  },
+  "description": {
+    "en": "A tiny star drops into the forest and hides. Chotu thinks it is lost. The last bounce shows why it waited.",
+    "hi": "एक छोटा तारा जंगल में गिरकर छिप जाता है। छोटू सोचता है कि वह खो गया है। आखिरी उछाल बताती है कि वह क्यों रुका था।"
+  },
+  "format": "canvas_cartoon",
+  "film": "story",
+  "aspect": "9:16",
+  "languages": ["en", "hi"],
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {"en": "WHY IS IT HIDING?", "hi": "ये छिप क्यों रहा है?"}
+  },
+  "tags": ["animation", "story", "Tooniverse"],
+  "sources": [],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "en": "A tiny star fell, then hid inside the bush.",
+        "hi": "एक छोटा तारा गिरा, फिर झाड़ी में छिप गया।"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [{"character": "chotu", "action": "jump", "emotion": "shock"}],
+        "props": [{"type": "star", "position": "left"}],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "wide",
+      "narration": {
+        "en": "Come out. I will take you home.",
+        "hi": "बाहर आओ। मैं तुम्हें घर ले चलूँगा।"
+      },
+      "stage": {
+        "background": "forest",
+        "actors": [{"character": "chotu", "action": "point", "emotion": "happy"}],
+        "props": [{"type": "star", "position": "right", "scale": 0.7}],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "mood": "tense",
+      "effect": "launch",
+      "camera": "left",
+      "narration": {
+        "en": "The star shook no, and rolled toward the dark trees.",
+        "hi": "तारे ने ना में सिर हिलाया, और अँधेरे पेड़ों की तरफ़ लुढ़क गया।"
+      },
+      "stage": {
+        "background": "forest",
+        "actors": [
+          {"character": "chotu", "action": "walk", "emotion": "shock"},
+          {"character": "meera", "action": "enter", "emotion": "shock"}
+        ],
+        "props": [{"type": "star", "position": "left"}],
+        "fx": "none"
+      }
+    },
+    {
+      "n": 4,
+      "speaker": "meera",
+      "mood": "tense",
+      "effect": "pop",
+      "camera": "right",
+      "narration": {
+        "en": "Wait. Look at the grass. Something else is moving.",
+        "hi": "रुको। घास देखो। कुछ और हिल रहा है।"
+      },
+      "stage": {
+        "background": "forest",
+        "actors": [
+          {"character": "meera", "action": "point", "emotion": "shock"},
+          {"character": "chotu", "action": "shake", "emotion": "shock"}
+        ],
+        "props": [{"type": "star"}],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "en": "A baby star was stuck under a leaf. The first star had stayed to light the way.",
+        "hi": "एक नन्हा तारा पत्ते के नीचे फँसा था। पहला तारा रास्ता दिखाने के लिए रुका था।"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [
+          {"character": "chotu", "action": "hold", "emotion": "joy"},
+          {"character": "meera", "action": "wave", "emotion": "joy"}
+        ],
+        "props": [{"type": "star", "position": "left"}, {"type": "star", "position": "right", "scale": 0.55}],
+        "fx": "sparkles"
+      }
+    },
+    {
+      "n": 6,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "en": "Go on. I will watch the bush until you both blink back.",
+        "hi": "जाओ। जब तक तुम दोनों आँख नहीं मारते, मैं झाड़ी देखता रहूँगा।"
+      },
+      "stage": {
+        "background": "night",
+        "actors": [{"character": "chotu", "action": "wave", "emotion": "joy"}],
+        "props": [{"type": "star", "position": "top"}],
+        "fx": "hearts"
+      }
+    }
+  ]
+}

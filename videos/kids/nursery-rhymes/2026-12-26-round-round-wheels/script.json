@@ -1,0 +1,123 @@
+{
+  "id": "2026-12-26-round-round-wheels",
+  "title": "Round and Round, the Little Wheels Go",
+  "titles": {
+    "en": "Round and Round, the Little Wheels Go 🚗",
+    "hi": "गोल-गोल पहिये चले 🚗"
+  },
+  "description": {
+    "en": "An original nursery rhyme with a little car and a playful bunny. Clap, count, and dance along!",
+    "hi": "छोटी गाड़ी और नटखट खरगोश की एक मज़ेदार कविता। साथ में ताली बजाओ, गिनो और नाचो!"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "musicVolume": 0.8,
+  "musicStyle": "nursery",
+  "animation": "enhanced",
+  "voices": {
+    "hi": {
+      "provider": "elevenlabs",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "name": "Sarah",
+      "model": "eleven_v3",
+      "stability": 0.5,
+      "expressive": true
+    },
+    "en": {
+      "provider": "elevenlabs",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "name": "Sarah",
+      "model": "eleven_v3",
+      "stability": 0.5,
+      "expressive": true
+    }
+  },
+  "thumbnail": {
+    "shot": 3,
+    "text": {
+      "en": "PEEKABOO!",
+      "hi": "कुक्कू!"
+    }
+  },
+  "tags": [
+    "nurseryrhymes",
+    "kids",
+    "hindirhymes",
+    "cartoon",
+    "Tooniverse"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "wide",
+      "narration": {
+        "hi": "गोल-गोल पहिये चले, पों-पों करती गाड़ी चले!",
+        "en": "Round and round, the little wheels go. Beep, beep, beep! Now fast, now slow!"
+      },
+      "pauseAfter": 0.25
+    },
+    {
+      "n": 2,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "ताली बजाओ, एक, दो, तीन! पेड़ के पीछे छिपा है कौन?",
+        "en": "Clap your hands, one, two, three! Who is hiding behind the tree?"
+      },
+      "pauseAfter": 0.65
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "punch",
+      "narration": {
+        "hi": "कुक्कू! खरगोश बाहर आया, उछल-उछलकर सबको हँसाया!",
+        "en": "Peekaboo! A bunny jumps high, waving hello to the big blue sky!"
+      },
+      "pauseAfter": 0.25
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "left",
+      "narration": {
+        "hi": "खरगोश कूदे, गाड़ी नाचे, सब मिलकर ताली बजाएँ!",
+        "en": "Bunny hops and the car goes round. Dance together, off the ground!"
+      },
+      "pauseAfter": 0.25
+    },
+    {
+      "n": 5,
+      "speaker": "narrator",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "wide",
+      "narration": {
+        "hi": "गोल-गोल पहिये रुके ज़रा... रुको! अब सबको कहो, टा-टा!",
+        "en": "Round and round, the little wheels go... Stop! Now wave goodbye, hello!"
+      },
+      "pauseAfter": 0.25
+    }
+  ]
+}

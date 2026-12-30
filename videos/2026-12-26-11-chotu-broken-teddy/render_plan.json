@@ -1,0 +1,163 @@
+{
+  "episode": "2026-12-26-11-chotu-broken-teddy",
+  "status": "ready_for_model_benchmark",
+  "reference_resolution": [
+    720,
+    1280
+  ],
+  "benchmark": {
+    "shot": 1,
+    "frames": 49,
+    "width": 320,
+    "height": 576
+  },
+  "shots": [
+    {
+      "number": 1,
+      "id": "opening",
+      "reference": "art/shot-01.jpg",
+      "motion_prompt": "Chotu tilts his head gently toward the small cream bunny, whose eyes lower toward the torn teddy. Bunny hugs the damaged teddy close, one subtle sniff, ears lower. Slow gentle push-in. Preserve the exact kitten and bunny faces, wardrobe, fur and plush toy from the reference. Warm cinematic workshop lighting; no new objects or cuts.",
+      "target_edit_seconds": 2,
+      "frames": 49,
+      "width": 320,
+      "height": 576,
+      "seed": 43,
+      "foley": "Soft cloth rustle and tiny nonverbal sniff."
+    },
+    {
+      "number": 2,
+      "id": "tear-close-up",
+      "reference": "art/insert-01.jpg",
+      "motion_prompt": "Close-up of the small cream bunny’s paws gently holding the tan teddy by its torn shoulder. Bunny blinks sadly, paw lightly brushes the loose fabric; keep stuffing and tear unchanged. Soft cinematic light, steady lens.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 43,
+      "foley": "Cloth creak and quiet breathing."
+    },
+    {
+      "number": 3,
+      "id": "reassurance",
+      "reference": "art/insert-02.jpg",
+      "motion_prompt": "Chotu gives the bunny a gentle reassuring pat on the shoulder. Bunny looks up toward Chotu, eyes soften. Teddy stays held in bunny’s paws. Preserve natural paws, faces and clothing.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 44,
+      "foley": "Soft pat, fabric rustle."
+    },
+    {
+      "number": 4,
+      "id": "inspect-bear",
+      "reference": "art/shot-02.jpg",
+      "motion_prompt": "Chotu gently turns the torn teddy toward himself, notices the loose seam, then looks toward the table. Bunny waits softly blurred behind. Deliberate subtle paw movements; preserve the single bear and exact faces.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 45,
+      "foley": "Wooden table tap."
+    },
+    {
+      "number": 5,
+      "id": "find-patch",
+      "reference": "art/insert-03.jpg",
+      "motion_prompt": "Chotu looks into the open wooden drawer of fabric scraps and gently puts a paw on the small blue heart patch. His eyes brighten. Teddy's torn left arm stays visible beside him; no new objects.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 46,
+      "foley": "Soft drawer scrape and cloth rustle."
+    },
+    {
+      "number": 6,
+      "id": "choose-patch",
+      "reference": "art/insert-04.jpg",
+      "motion_prompt": "Chotu carefully lifts the tiny blue heart fabric patch a little above the torn teddy and looks down with hopeful concentration. Keep the patch loose and the seam torn at this moment. Stable camera.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 47,
+      "foley": "Soft cloth flutter."
+    },
+    {
+      "number": 7,
+      "id": "waiting-bunny",
+      "reference": "art/insert-05.jpg",
+      "motion_prompt": "Bunny sits on the bench with paws clasped, briefly looks toward Chotu working in the blurred background, then blinks with a hopeful smile. Keep exact faces and room.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 48,
+      "foley": "Soft wool rustle and quiet breath."
+    },
+    {
+      "number": 8,
+      "id": "blue-heart-repair",
+      "reference": "art/shot-03.jpg",
+      "motion_prompt": "Chotu softly smooths the already sewn blue heart patch on the repaired teddy arm with a furry paw, blinking proudly. Teddy stays still and unchanged, tactile stitches, tiny fur movement. No sewing tools; match cut from earlier torn bear.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 49,
+      "foley": "Cloth swish, light wooden tap."
+    },
+    {
+      "number": 9,
+      "id": "surprise-return",
+      "reference": "art/shot-04.jpg",
+      "motion_prompt": "Chotu gently offers the repaired teddy to the happy bunny, whose eyes widen and smile grows. Bunny reaches toward it. Exact reference positions, stable heart patch, one teddy only, no extra limbs.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 50,
+      "foley": "Gentle plush rustle, happy nonverbal squeak."
+    },
+    {
+      "number": 10,
+      "id": "handoff-detail",
+      "reference": "art/insert-06.jpg",
+      "motion_prompt": "Close-up of both characters' furry paws gently holding the single repaired teddy. Bunny's paws draw him a little closer while Chotu loosens his hold. Blue heart remains unchanged, smile in background.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 51,
+      "foley": "Quiet fabric movement."
+    },
+    {
+      "number": 11,
+      "id": "hug",
+      "reference": "art/shot-05.jpg",
+      "motion_prompt": "Bunny snuggles against Chotu while hugging the repaired teddy. Bunny smiles with eyes closed and kitten blinks and leans cheek closer. Preserve exact poses, faces, outfit and toy. Warm cinematic window light.",
+      "target_edit_seconds": 2.7,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 52,
+      "foley": "Soft hug rustle, delighted nonverbal exhale."
+    },
+    {
+      "number": 12,
+      "id": "heart-close",
+      "reference": "art/insert-07.jpg",
+      "motion_prompt": "Extreme close-up of the repaired teddy's stitched sky-blue heart patch; bunny’s paw cradles it, the smiling kitten and rabbit subtly move behind. Slow gentle rack focus toward the happy pair, no text, no extra props.",
+      "target_edit_seconds": 3,
+      "frames": 65,
+      "width": 320,
+      "height": 576,
+      "seed": 53,
+      "foley": "Soft cloth brush and quiet room tone."
+    }
+  ],
+  "quality_gate": "First shot must decode and show coherent natural motion with stable character and prop identity, no deformation or severe detail loss. Do not assemble or upload unreviewed generated footage. Review local generation resolution and native motion; do not present a still pan as character animation.",
+  "target_duration_seconds": 32,
+  "minimum_duration_seconds": 30
+}

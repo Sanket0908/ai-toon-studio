@@ -1,0 +1,35 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and local runtimes
+node_modules/
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+engines/*/runtime/
+engines/*/models/
+*.log
+*.pid
+
+# Generated media
+videos/**/lines/
+videos/**/*.mp4
+videos/**/*.wav
+videos/**/*.mp3
+videos/**/*.aiff
+videos/**/*.blend
+videos/**/*.blend1
+videos/**/*.zip
+videos/**/*frames/
+videos/**/preview*/
+videos/**/cinematic-preview*/
+videos/**/blender-*/
+videos/**/cover.png
+videos/**/contact-sheet.jpg
+videos/**/cta-still.png
+videos/**/endcard-background.png

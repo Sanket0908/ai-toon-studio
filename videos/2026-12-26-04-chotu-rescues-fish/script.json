@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-26-04-chotu-rescues-fish",
+  "audience": "all_ages_visual",
+  "format": "ai_video_micro",
+  "series": "kitten-chotu",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg"
+  },
+  "slug": "chotu-rescues-fish",
+  "hero": "Chotu the kitten",
+  "uses_reference": true,
+  "title": "Kitten Risks Everything For A Tiny Fish! 🐟😭 #shorts",
+  "hook_text": "Save him before it dries! ⏱️🐟",
+  "video_prompt": "Pixar style 3D animation, vertical 9:16 framing. In the first 5 seconds, on cracked sun-scorched stone, the orange tabby kitten from <IMAGE_0> spots a sparkling tiny goldfish thrashing violently inside a rapidly shrinking, evaporating puddle under blinding sunlight. In the middle 5 seconds, Chotu sprints to a nearby dripping public garden fountain, catches clear fresh water in a discarded porcelain teacup, and races back at top speed, shielding the full cup with both paws. In the final 5 seconds, Chotu dives forward and scoops the gasping fish safely into the brimming teacup just as the puddle dries completely into cracked dust; the fish leaps happily, blowing bubbles and nudging Chotu's wet nose while Chotu beams in joyful relief. High contrast heat shimmer transitioning to cool sparkling water splash, dramatic heroic payoff.",
+  "description": "Chotu proves cats and fish can be the greatest heroes together.\nNever leave a friend behind, no matter how small.\n#chotu #kitten #animalrescue #hero #cuteanimation",
+  "tags": [
+    "chotu",
+    "hero cat",
+    "kitten save",
+    "rescue mission",
+    "pixar 3d",
+    "emotional story",
+    "animal friendship",
+    "trending shorts"
+  ],
+  "self_score": {
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  },
+  "review": {
+    "slug": "chotu-rescues-fish",
+    "clarity": 10,
+    "hook": 9,
+    "payoff": 10
+  }
+}

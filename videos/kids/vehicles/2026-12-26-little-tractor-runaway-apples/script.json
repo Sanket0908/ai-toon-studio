@@ -1,0 +1,177 @@
+{
+  "characterVoices": {
+    "arjun": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+        "name": "Liam",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "papa": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    },
+    "chotu": {
+      "hi": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      },
+      "en": {
+        "provider": "elevenlabs",
+        "voice_id": "bIHbv24MWmeRgasZH58o",
+        "name": "Will",
+        "model": "eleven_v3",
+        "stability": 0.5,
+        "expressive": true
+      }
+    }
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.5,
+  "id": "kids/vehicles/2026-12-26-little-tractor-runaway-apples",
+  "title": "अरे! सारे सेब भाग गए! 🍎🚜",
+  "titles": {
+    "hi": "अरे! सारे सेब भाग गए! 🍎🚜"
+  },
+  "description": {
+    "hi": "बगीचे में ट्रक के सेब बिखर जाते हैं। छोटा ट्रैक्टर और लाल गाड़ी मिलकर उन्हें वापस लाते हैं।"
+  },
+  "languages": [
+    "hi"
+  ],
+  "status": "rendered",
+  "strictVoice": true,
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "सेब भाग गए!"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "tractor",
+    "cartoon",
+    "kids",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "papa",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "अरे! मेरे सारे सेब लुढ़क रहे हैं!"
+      },
+      "pauseAfter": 1.483
+    },
+    {
+      "n": 2,
+      "speaker": "arjun",
+      "delivery": "excited",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "left",
+      "narration": {
+        "hi": "देखो! एक सेब तो भाग निकला!"
+      },
+      "pauseAfter": 1.483
+    },
+    {
+      "n": 3,
+      "speaker": "chotu",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "right",
+      "narration": {
+        "hi": "चिंता मत करो! मैं टोकरी लाता हूँ!"
+      },
+      "pauseAfter": 1.483
+    },
+    {
+      "n": 4,
+      "speaker": "chotu",
+      "delivery": "playful",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "लाल सेब गिनो! एक, दो, तीन, चार!"
+      },
+      "pauseAfter": 1.883
+    },
+    {
+      "n": 5,
+      "speaker": "arjun",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "hi": "आखिरी सेब पकड़ लिया! वाह!"
+      },
+      "pauseAfter": 1.783
+    },
+    {
+      "n": 6,
+      "speaker": "papa",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "अब मिलकर सेब की दावत करेंगे!"
+      },
+      "pauseAfter": 2.283
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "wide",
+      "narration": {
+        "hi": "दोस्तों के साथ सब बाँटना अच्छा है!"
+      },
+      "pauseAfter": 1.0
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26-16-chotu-tiny-robot",
+  "title": "The Kitten’s Broken Robot Came to Life 🤖🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 18,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "A little tin wind-up robot lies sideways with its wheel detached, Chotu staring with enormous worried eyes.",
+    "thumbnail_direction": "Toy robot tipped over, detached wheel, worried kitten face."
+  },
+  "cast": "Chotu, tiny toy robot (tin green body, two round eyes, single red wheel).",
+  "prop_continuity": "Toy robot with detached red wheel, little spare button wheel, worktable.",
+  "hook_text": "His toy stopped moving.",
+  "optional_caption": {
+    "text": "His toy stopped moving.",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "Broken toy: Robot rolls a few centimeters, stops, and rests harmlessly on its side beside its loose red wheel. Chotu’s ears droop.",
+    "Discovery: Chotu sees a spare red button on the wooden table, holds it next to the robot and smiles at the match.",
+    "Repair: Match-cut to button-shaped wheel attached to the intact robot. Chotu sets it upright and turns a harmless wind-up knob.",
+    "Dance surprise: Robot moves in a tiny wobbly circle instead of a straight line. Chotu’s face changes from confusion to laughter; he taps paws in rhythm.",
+    "Tiny dance partners: Top-down shot: Chotu and the toy move in matching small circles. Final pose close to opening composition with robot upright."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "beat": "Broken toy",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Shot action: Robot rolls a few centimeters, stops, and rests harmlessly on its side beside its loose red wheel. Chotu’s ears droop.",
+      "foley": "Tiny wheel click, soft stop."
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 7,
+      "beat": "Discovery",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Shot action: Chotu sees a spare red button on the wooden table, holds it next to the robot and smiles at the match.",
+      "foley": "Button tap, curious squeak."
+    },
+    {
+      "start_seconds": 7,
+      "end_seconds": 10,
+      "beat": "Repair",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Shot action: Match-cut to button-shaped wheel attached to the intact robot. Chotu sets it upright and turns a harmless wind-up knob.",
+      "foley": "Soft mechanical clicks."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "beat": "Dance surprise",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Shot action: Robot moves in a tiny wobbly circle instead of a straight line. Chotu’s face changes from confusion to laughter; he taps paws in rhythm.",
+      "foley": "Original toy clicks and squeaks."
+    },
+    {
+      "start_seconds": 15,
+      "end_seconds": 18,
+      "beat": "Tiny dance partners",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Shot action: Top-down shot: Chotu and the toy move in matching small circles. Final pose close to opening composition with robot upright.",
+      "foley": "Soft giggle, mechanical click."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu, tiny toy robot (tin green body, two round eyes, single red wheel). Toy robot with detached red wheel, little spare button wheel, worktable. Sequence: 0–3s: Robot rolls a few centimeters, stops, and rests harmlessly on its side beside its loose red wheel. Chotu’s ears droop. 3–7s: Chotu sees a spare red button on the wooden table, holds it next to the robot and smiles at the match. 7–10s: Match-cut to button-shaped wheel attached to the intact robot. Chotu sets it upright and turns a harmless wind-up knob. 10–15s: Robot moves in a tiny wobbly circle instead of a straight line. Chotu’s face changes from confusion to laughter; he taps paws in rhythm. 15–18s: Top-down shot: Chotu and the toy move in matching small circles. Final pose close to opening composition with robot upright.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed."
+  ],
+  "description": "A little broken toy becomes Chotu’s funniest new dance partner.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 6,
+    "reason": "Toy transformation and a funny dance payoff, appealing to both children and adults. Mechanical motion may challenge the first local model.",
+    "validation": "Creative judgment only; not a prediction of views."
+  }
+}

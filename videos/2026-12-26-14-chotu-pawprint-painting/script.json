@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-26-14-chotu-pawprint-painting",
+  "title": "He Ruined His Painting… or Did He? 🎨🐱 #Shorts",
+  "audience": "all_ages_visual",
+  "intended_audience": "family and children; review actual rendered video for YouTube classification",
+  "format": "ai_video",
+  "series": "kitten-chotu",
+  "languages": [
+    "none"
+  ],
+  "duration_seconds": 18,
+  "aspect_ratio": "9:16",
+  "status": "script_draft",
+  "art": {
+    "reference": "assets/characters/kitten/ref.jpg",
+    "first_frame": "A giant orange pawprint appears on a nearly finished flower painting; Chotu looks astonished.",
+    "thumbnail_direction": "Chotu’s shocked expression beside one enormous orange pawprint on the drawing."
+  },
+  "cast": "Chotu alone; optional bunny friend in final shot.",
+  "prop_continuity": "Washable orange and green paint, paper on table, flower painting.",
+  "hook_text": "One tiny mistake…",
+  "optional_caption": {
+    "text": "One tiny mistake…",
+    "placement": "top safe area, post-production only",
+    "duration_seconds": 2
+  },
+  "visual_direction": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement.",
+  "beats": [
+    "The mistake: Extreme close-up: Chotu accidentally presses an orange-painted paw onto his simple flower drawing, making an oversized pawprint. His face appears in the background, shocked.",
+    "Thinking: He turns the paper slightly, studies the shape, then perks his ears up at an idea.",
+    "Transformation: Match-cut through two close-ups as the orange pawprint becomes a bright flower with a green stem and small leaves. Keep paint and paper exactly consistent.",
+    "Reveal: Pull back to show a cheerful field of pawprint flowers on the paper. Chotu grins proudly; bunny friend claps once.",
+    "Oops again: Chotu lifts the paper and reveals one tiny orange paint spot on his nose. He smiles right at camera."
+  ],
+  "scenes": [
+    {
+      "start_seconds": 0,
+      "end_seconds": 3,
+      "beat": "The mistake",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Shot action: Extreme close-up: Chotu accidentally presses an orange-painted paw onto his simple flower drawing, making an oversized pawprint. His face appears in the background, shocked.",
+      "foley": "Soft plop, tiny gasp."
+    },
+    {
+      "start_seconds": 3,
+      "end_seconds": 6,
+      "beat": "Thinking",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Shot action: He turns the paper slightly, studies the shape, then perks his ears up at an idea.",
+      "foley": "Paper scrape, curious hum-like nonverbal chirp."
+    },
+    {
+      "start_seconds": 6,
+      "end_seconds": 10,
+      "beat": "Transformation",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Shot action: Match-cut through two close-ups as the orange pawprint becomes a bright flower with a green stem and small leaves. Keep paint and paper exactly consistent.",
+      "foley": "Brush swish, paper tap."
+    },
+    {
+      "start_seconds": 10,
+      "end_seconds": 15,
+      "beat": "Reveal",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Shot action: Pull back to show a cheerful field of pawprint flowers on the paper. Chotu grins proudly; bunny friend claps once.",
+      "foley": "Soft claps, delighted squeak."
+    },
+    {
+      "start_seconds": 15,
+      "end_seconds": 18,
+      "beat": "Oops again",
+      "image_to_video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Cast and props: Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Shot action: Chotu lifts the paper and reveals one tiny orange paint spot on his nose. He smiles right at camera.",
+      "foley": "Little comic snort."
+    }
+  ],
+  "video_prompt": "Original premium cinematic 3D animated family short; realistic fine orange tabby fur, natural whiskers and believable expressive animal motion. Match Chotu exactly to assets/characters/kitten/ref.jpg; preserve facial markings, proportions and outfit from the chosen reference across shots. Film-style soft light, shallow depth of field where appropriate, coherent shadows, tactile materials, expressive but restrained facial animation. Portrait 9:16, stable readable framing; subject and important props inside central safe area. No text, watermarks, logos, human hands, excessive tears, graphic harm or frantic camera movement. Chotu alone; optional bunny friend in final shot. Washable orange and green paint, paper on table, flower painting. Sequence: 0–3s: Extreme close-up: Chotu accidentally presses an orange-painted paw onto his simple flower drawing, making an oversized pawprint. His face appears in the background, shocked. 3–6s: He turns the paper slightly, studies the shape, then perks his ears up at an idea. 6–10s: Match-cut through two close-ups as the orange pawprint becomes a bright flower with a green stem and small leaves. Keep paint and paper exactly consistent. 10–15s: Pull back to show a cheerful field of pawprint flowers on the paper. Chotu grins proudly; bunny friend claps once. 15–18s: Chotu lifts the paper and reveals one tiny orange paint spot on his nose. He smiles right at camera.",
+  "production_notes": [
+    "Story timings are intended final edit durations; split shots into compatible short local generations when needed and assemble after preview.",
+    "Create consistent first-frame references for each shot before generating; carry forward last frame when visually appropriate.",
+    "No spoken dialogue needed. Original nonmusical foley only; if narration is later needed, use approved ElevenLabs voice with appropriate commercial rights.",
+    "No final.mp4 or publishing until visual quality, continuity, timing and audio are reviewed."
+  ],
+  "description": "Chotu turns a little accident into a beautiful pawprint masterpiece.\n#Tooniverse #Kitten #Animation #Shorts",
+  "tags": [
+    "tooniverse",
+    "chotu",
+    "kitten",
+    "cute animation",
+    "3d animation",
+    "family animation",
+    "shorts"
+  ],
+  "editorial_priority": {
+    "rank": 4,
+    "reason": "A satisfying visual before-and-after and a funny final beat; the paint transformation is easy to understand internationally.",
+    "validation": "Creative judgment only; not a prediction of views."
+  }
+}

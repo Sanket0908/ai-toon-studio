@@ -1,0 +1,5 @@
+# बारिश के बाद इंद्रधनुष कैसे बनता है? 🌈
+
+छोटा बादल बच्चों को रंगीन इंद्रधनुष का रहस्य दिखाता है। धूप और बारिश की बूँदों से इंद्रधनुष कैसे बनता है, जानें।
+
+Original Hindi science animation for kids; uses the free local voice engine.

@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-26-zoom-supercar-little-star",
+  "title": "Zoom and the Little Lost Star",
+  "titles": {
+    "en": "Can This Supercar Help the Lost Star? 🏎️⭐",
+    "hi": "सुपरकार और खोया हुआ छोटा तारा 🏎️⭐"
+  },
+  "description": {
+    "en": "Zoom the supercar and his friends, a bike and a truck, help a little lost star find its way home.",
+    "hi": "ज़ूम सुपरकार और उसके दोस्त, एक बाइक और एक ट्रक, मिलकर एक खोए हुए छोटे तारे को उसके घर पहुँचाते हैं।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "status": "rendered",
+  "audience": "kids",
+  "voiceProfile": "kitten",
+  "musicVolume": 0.55,
+  "audioMix": "studio",
+  "animation": "enhanced",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "en": "A STAR FELL DOWN!",
+      "hi": "तारा गिर गया!"
+    }
+  },
+  "tags": [
+    "supercar",
+    "cars",
+    "friends",
+    "kids",
+    "cartoon",
+    "Tooniverse"
+  ],
+  "characterVoices": {
+    "arjun": {
+      "hi": {
+        "provider": "kitten",
+        "voice": "Arjun",
+        "speed": 1.02,
+        "weights": "int4"
+      },
+      "en": {
+        "provider": "kitten",
+        "voice": "Max",
+        "speed": 1.02,
+        "weights": "int4"
+      }
+    },
+    "meera": {
+      "hi": {
+        "provider": "kitten",
+        "voice": "Ananya",
+        "speed": 1.02,
+        "weights": "int4"
+      },
+      "en": {
+        "provider": "kitten",
+        "voice": "Serena",
+        "speed": 1.02,
+        "weights": "int4"
+      }
+    },
+    "papa": {
+      "hi": {
+        "provider": "kitten",
+        "voice": "Vikram",
+        "speed": 1.02,
+        "weights": "int4"
+      },
+      "en": {
+        "provider": "kitten",
+        "voice": "Danny",
+        "speed": 1.02,
+        "weights": "int4"
+      }
+    }
+  },
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "arjun",
+      "delivery": "excited",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "punch",
+      "narration": {
+        "en": "Vroom! Whoa! A little star just fell from the sky!",
+        "hi": "वर्रर! अरे! आसमान से एक छोटा तारा गिर गया!"
+      },
+      "pauseAfter": 0.35
+    },
+    {
+      "n": 2,
+      "speaker": "meera",
+      "delivery": "curious",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "left",
+      "narration": {
+        "en": "Oh, Zoom! This little star is lost. Can we take it home?",
+        "hi": "अरे ज़ूम! ये छोटा तारा खो गया है। क्या हम इसे घर पहुँचा सकते हैं?"
+      },
+      "pauseAfter": 0.3
+    },
+    {
+      "n": 3,
+      "speaker": "arjun",
+      "delivery": "surprised",
+      "mood": "tense",
+      "effect": "boing",
+      "camera": "shake",
+      "narration": {
+        "en": "Leave it to me! I'll climb this mountain... Oh no! My wheels are slipping!",
+        "hi": "मुझ पर छोड़ो! मैं पहाड़ पर चढ़ूँगा... अरे नहीं! मेरे पहिये फिसल रहे हैं!"
+      },
+      "pauseAfter": 0.3
+    },
+    {
+      "n": 4,
+      "speaker": "papa",
+      "delivery": "happy",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "right",
+      "narration": {
+        "en": "Hop on, Zoom! Together, we can do anything!",
+        "hi": "ज़ूम, मेरे ट्रक पर आ जाओ! साथ मिलकर हम सब कुछ कर सकते हैं!"
+      },
+      "pauseAfter": 0.35
+    },
+    {
+      "n": 5,
+      "speaker": "meera",
+      "delivery": "playful",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "wide",
+      "narration": {
+        "en": "Follow me to the top! Count with me! One... two... three!",
+        "hi": "मेरे पीछे ऊपर आओ! मेरे साथ गिनो! एक... दो... तीन!"
+      },
+      "pauseAfter": 0.65
+    },
+    {
+      "n": 6,
+      "speaker": "papa",
+      "delivery": "excited",
+      "mood": "wonder",
+      "effect": "magic",
+      "camera": "punch",
+      "narration": {
+        "en": "We made it! Look, the little star is flying home!",
+        "hi": "हम पहुँच गए! देखो, छोटा तारा उड़कर अपने घर जा रहा है!"
+      },
+      "pauseAfter": 0.35
+    },
+    {
+      "n": 7,
+      "speaker": "arjun",
+      "delivery": "laughing",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "en": "With my friends, I'm more than fast. I'm super! Beep, beep!",
+        "hi": "दोस्तों के साथ मैं और भी सुपर हूँ! पों-पों!"
+      },
+      "pauseAfter": 0.5
+    }
+  ]
+}

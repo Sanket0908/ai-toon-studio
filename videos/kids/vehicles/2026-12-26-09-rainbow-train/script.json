@@ -1,0 +1,115 @@
+{
+  "id": "kids/vehicles/2026-12-26-09-rainbow-train",
+  "title": "रंगों वाली छोटी रेलगाड़ी 🚂🌈",
+  "titles": {
+    "hi": "रंगों वाली छोटी रेलगाड़ी 🚂🌈"
+  },
+  "description": {
+    "hi": "एक छोटी रेलगाड़ी रंगहीन गाँव में लाल, नीला और पीला रंग लेकर पहुँचती है। बच्चों के लिए रंगों और मदद की प्यारी कहानी।"
+  },
+  "format": "canvas_cartoon",
+  "film": "custom",
+  "aspect": "9:16",
+  "audience": "kids",
+  "animation": "enhanced",
+  "musicVolume": 0.5,
+  "languages": [
+    "hi"
+  ],
+  "voiceProfile": "kitten",
+  "status": "rendered",
+  "thumbnail": {
+    "shot": 1,
+    "text": {
+      "hi": "कहाँ गए रंग?"
+    }
+  },
+  "tags": [
+    "hindikahani",
+    "train",
+    "colors",
+    "cartoon",
+    "kids",
+    "Tooniverse",
+    "Shorts"
+  ],
+  "shots": [
+    {
+      "n": 1,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "अरे! इस छोटे गाँव के सारे रंग कहाँ गए?"
+      },
+      "pauseAfter": 1.206
+    },
+    {
+      "n": 2,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "launch",
+      "camera": "right",
+      "narration": {
+        "hi": "छुक छुक! मैं रंगों की रेलगाड़ी हूँ!"
+      },
+      "pauseAfter": 1.506
+    },
+    {
+      "n": 3,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "left",
+      "narration": {
+        "hi": "पहला डिब्बा लाल है। छत लाल हो गई!"
+      },
+      "pauseAfter": 1.406
+    },
+    {
+      "n": 4,
+      "speaker": "narrator",
+      "mood": "happy",
+      "effect": "pop",
+      "camera": "punch",
+      "narration": {
+        "hi": "दूसरा डिब्बा नीला! खिड़कियाँ चमक उठीं।"
+      },
+      "pauseAfter": 1.506
+    },
+    {
+      "n": 5,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "magic",
+      "camera": "right",
+      "narration": {
+        "hi": "और ये पीला रंग! फूल खिल गए!"
+      },
+      "pauseAfter": 1.706
+    },
+    {
+      "n": 6,
+      "speaker": "narrator",
+      "mood": "wonder",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "वाह! गाँव फिर से रंगों में नहा गया।"
+      },
+      "pauseAfter": 1.806
+    },
+    {
+      "n": 7,
+      "speaker": "chotu",
+      "mood": "happy",
+      "effect": "happy",
+      "camera": "wide",
+      "narration": {
+        "hi": "खुशियाँ बाँटें तो दुनिया और सुंदर बनती है!"
+      },
+      "pauseAfter": 1.3
+    }
+  ]
+}
